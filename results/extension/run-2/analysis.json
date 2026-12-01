@@ -1,0 +1,60 @@
+{
+ "primary_rows": 320,
+ "primary_composed": 320,
+ "primary_with_gap": 320,
+ "unsound_rows": 0,
+ "pacti_failure_fraction": 0.0,
+ "excluded_fraction": 0.0,
+ "cross_op_share": {
+  "median": 0.22899864300892941,
+  "ci95": [
+   0.1686432439938884,
+   0.28736465973510544
+  ],
+  "clusters": 40,
+  "rows": 320
+ },
+ "sign_test": {
+  "below": 38,
+  "above": 2,
+  "non_tied": 40,
+  "p_value": 1.4933903003111482e-09
+ },
+ "verdict": "H1 supported: most of the gap comes from inside single operations",
+ "secondary": {
+  "lattice_share": {
+   "median": 0.1720753950796834,
+   "ci95": [
+    0.13227513227513304,
+    0.2536686730353395
+   ],
+   "clusters": 40,
+   "rows": 320
+  },
+  "within_op_share": {
+   "median": 0.5054908480400947,
+   "ci95": [
+    0.4350064350063863,
+    0.5746268656716765
+   ],
+   "clusters": 40,
+   "rows": 320
+  }
+ },
+ "exact_adders_rows": 160,
+ "exact_adders_cross_share_zero": 160,
+ "per_setting_median_cross_share": {
+  "x=5.0|c=6.0|prod=7.0|acc=5.0": 0.35562926760414576,
+  "x=5.0|c=6.0|prod=7.0|acc=6.0": 0.2086247672721755,
+  "x=5.0|c=8.0|prod=7.0|acc=5.0": 0.3143352824005951,
+  "x=5.0|c=8.0|prod=7.0|acc=6.0": 0.14318854491639954,
+  "x=6.0|c=6.0|prod=8.0|acc=6.0": 0.40961845523224405,
+  "x=6.0|c=6.0|prod=8.0|acc=7.0": 0.20862476727218426,
+  "x=6.0|c=8.0|prod=8.0|acc=6.0": 0.23902915329890417,
+  "x=6.0|c=8.0|prod=8.0|acc=7.0": 0.10815785290599791
+ },
+ "max_abs_tool_slack_pacti": 2.931682674400804e-16,
+ "max_abs_tool_slack_lattice": 2.931682674400804e-16,
+ "worker_failures": [],
+ "wall_seconds": 832.3
+}

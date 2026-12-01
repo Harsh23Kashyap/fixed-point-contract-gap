@@ -1,0 +1,142 @@
+/* Graphite ramp, one highlighter accent. Sizes in rem so 200 and 250 percent text scale the whole layout. */
+:root {
+  --bg: #f4f4f1; --surface: #ffffff; --text: #1c1d1f; --text-2: #46484d; --muted: #5d6067;
+  --line: #8a8d94; --hair: rgba(28, 29, 31, 0.1); --accent: #ffc670; --ink: #7a4b00; --on-accent: #1c1d1f;
+  --band: rgba(28, 29, 31, 0.08); --hatch-bg: #ffffff; --hatch-line: #8a8d94;
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 1rem; --s4: 1.5rem; --s5: 2rem; --s6: 3rem;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17181b; --surface: #202125; --text: #ececea; --text-2: #c4c5c9; --muted: #a3a5ab;
+    --line: #7d8088; --hair: rgba(236, 236, 234, 0.1); --ink: #ffc670;
+    --band: rgba(236, 236, 234, 0.1); --hatch-bg: #202125; --hatch-line: #7d8088;
+  }
+}
+
+[hidden] { display: none !important; }
+html { background: var(--bg); color: var(--text); font-family: "Overpass", "Helvetica Neue", Arial, sans-serif; font-size: 100%; line-height: 1.55; }
+body { font-size: 1rem; }
+::selection { background: var(--accent); color: var(--on-accent); }
+.num, code, .bits + span, .tick { font-family: "Overpass Mono", Menlo, monospace; font-variant-numeric: tabular-nums; }
+code { font-size: 0.875rem; overflow-wrap: anywhere; }
+h1, h2, h3, h4 { font-weight: 600; line-height: 1.2; margin: 0 0 var(--s2); }
+h1 { font-size: 2.5rem; max-width: 22ch; }
+h2 { font-size: 1.5625rem; margin-top: var(--s5); }
+h3 { font-size: 1.25rem; margin-top: var(--s4); }
+h4 { font-size: 1rem; margin-top: 0; }
+p, ul, dl { margin: 0 0 var(--s3); }
+p, li { max-width: 68ch; }
+p, li, dd { hyphens: manual; }
+a { color: var(--ink); text-underline-offset: 0.15em; }
+.muted { color: var(--muted); }
+.skip { background: var(--accent); color: var(--on-accent); }
+:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+
+.masthead, main, footer { max-width: 80rem; margin: 0 auto; padding-left: var(--s4); padding-right: var(--s4); }
+.masthead { padding-top: var(--s6); padding-bottom: var(--s3); }
+.kicker { color: var(--text-2); margin-bottom: var(--s2); }
+footer { padding-top: var(--s5); padding-bottom: var(--s6); color: var(--text-2); border-top: 1px solid var(--hair); margin-top: var(--s6); }
+footer p { margin-bottom: var(--s1); }
+@media (max-width: 40rem) {
+  .masthead, main, footer { padding-left: var(--s3); padding-right: var(--s3); }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+  h3, .card-title { font-size: 1.125rem; }
+  h1, h2, h3, h4 { hyphens: auto; overflow-wrap: break-word; }
+  h1, h2, h3, h4, p, li, dd { hyphenate-limit-chars: 7 3 3; }
+  p, li, dd { hyphens: auto; }
+  .card, .evidence { padding: var(--s3); }
+}
+
+/* First screen: text column beside the saved case. */
+.first { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s5); align-items: center; }
+.first-text h2:first-child { margin-top: 0; }
+@media (max-width: 60rem) { .first { grid-template-columns: minmax(0, 1fr); } }
+.finding { font-size: 1.25rem; line-height: 1.4; }
+.fig { font-family: "Overpass Mono", Menlo, monospace; font-variant-numeric: tabular-nums; background: var(--accent); color: var(--on-accent); padding: 0 var(--s1); border-radius: 4px; }
+.label { color: var(--muted); font-size: 0.875rem; }
+.action, button { display: inline-flex; align-items: center; gap: var(--s2); min-height: 44px; padding: var(--s2) var(--s3); border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; text-decoration: none; transition: background-color 120ms var(--ease), border-color 120ms var(--ease); }
+.action { background: var(--accent); color: var(--on-accent); border-color: var(--ink); }
+button:disabled { color: var(--muted); border-style: dashed; cursor: default; }
+button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--ink); }
+button[aria-pressed="true"] .muted { color: var(--on-accent); }
+@media (hover: hover) and (pointer: fine) { button:not(:disabled):not([aria-pressed="true"]):hover { background: var(--bg); } }
+
+.card { background: var(--surface); border: 1px solid var(--hair); border-radius: 12px; padding: var(--s4); margin: 0; }
+.card-title { font-size: 1.25rem; margin-top: 0; }
+.saved figcaption p { font-size: 0.875rem; }
+
+/* Bit cells and the gap ruler. */
+.bits { display: block; width: 6.25rem; height: auto; margin: var(--s2) 0; }
+.bits-note { font-size: 0.875rem; }
+.bit { fill: var(--text-2); }
+.bit-drop { fill: none; stroke: var(--line); stroke-dasharray: 2 1; }
+.ruler { display: block; width: 100%; height: auto; margin: var(--s3) 0 var(--s2); }
+.seg-cross { fill: var(--accent); stroke: var(--ink); stroke-width: 1.5; }
+.seg-within { fill: var(--text-2); }
+.seg-lattice { stroke: var(--line); stroke-width: 1; }
+.hatch-bg { fill: var(--hatch-bg); }
+.hatch-line { stroke: var(--hatch-line); stroke-width: 2; }
+.ruler-end { stroke: var(--text); stroke-width: 2; }
+.legend { list-style: none; padding: 0; display: grid; gap: var(--s1); font-size: 0.875rem; }
+.legend li { display: flex; align-items: baseline; gap: var(--s2); }
+.key { display: inline-block; flex: none; width: 0.875rem; height: 0.875rem; border-radius: 2px; transform: translateY(0.125rem); }
+.key-cross { background: var(--accent); border: 1.5px solid var(--ink); }
+.key-within { background: var(--text-2); }
+.key-lattice { background: repeating-linear-gradient(45deg, var(--line) 0 2px, var(--surface) 2px 5px); border: 1px solid var(--line); }
+.pair-list { font-size: 0.875rem; }
+.pair-list dt { color: var(--text-2); }
+.pair-list dd { margin: 0; }
+
+/* The measured chart. */
+#status { color: var(--muted); }
+#status { font-size: 0.875rem; margin-top: var(--s4); }
+.error { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: var(--s4); margin: var(--s4) 0; }
+.strip-section { margin-top: var(--s6); }
+.strip { display: block; width: 100%; min-width: 30rem; height: auto; background: var(--surface); border: 1px solid var(--hair); border-radius: 12px; }
+.band { fill: var(--band); }
+.target { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.median { stroke: var(--text); stroke-width: 3; }
+.axis { stroke: var(--line); stroke-width: 1; }
+.dot { fill: var(--text); }
+.dot-on { fill: var(--accent); stroke: var(--ink); stroke-width: 2; }
+.tick { fill: var(--muted); font-size: 12px; }
+.caption { color: var(--text-2); font-size: 0.875rem; margin-top: var(--s2); }
+
+/* The paper half and our half. */
+.halves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: var(--s3) var(--s5); margin-top: var(--s4); }
+
+/* Case bench. */
+.bench { margin-top: var(--s6); padding-top: var(--s2); border-top: 1px solid var(--hair); }
+.bench-intro { color: var(--text-2); }
+.bench-grid { display: grid; grid-template-columns: minmax(12rem, 16rem) minmax(0, 1fr); gap: var(--s5); align-items: start; }
+@media (max-width: 52rem) { .bench-grid { grid-template-columns: minmax(0, 1fr); } }
+.hint { color: var(--muted); font-size: 0.875rem; }
+.scroll-y { max-height: 32rem; overflow-y: auto; }
+.triple-list { display: grid; gap: var(--s1); padding: var(--s1); }
+.triple { justify-content: space-between; width: 100%; flex-wrap: wrap; }
+.setting-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: var(--s2); }
+.setting { flex-direction: column; align-items: flex-start; text-align: left; font-size: 0.875rem; }
+.setting .bits { margin: 0; }
+.setting[aria-pressed="true"] .bit { fill: var(--on-accent); }
+.walk { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin: var(--s3) 0; }
+.walk p { margin: 0; }
+.evidence { background: var(--surface); border: 1px solid var(--hair); border-radius: 12px; padding: var(--s4); margin-top: var(--s3); }
+.compare-bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-top: var(--s4); }
+select { min-height: 44px; max-width: 100%; padding: var(--s2) var(--s3); border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+
+/* Disclosures. */
+.disclosures { margin-top: var(--s6); }
+details { border-top: 1px solid var(--hair); padding: var(--s2) 0; }
+details:last-of-type { border-bottom: 1px solid var(--hair); }
+summary { display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+details[open] > summary { margin-bottom: var(--s2); }
+details h3 { font-size: 1rem; margin-top: var(--s3); }
+
+/* Small screens, placed last so it wins over the card and title sizes above. */
+@media (max-width: 40rem) {
+  .card, .evidence { padding: var(--s3); }
+  .card-title { font-size: 1.125rem; }
+}

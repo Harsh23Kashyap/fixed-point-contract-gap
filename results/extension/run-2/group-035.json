@@ -1,0 +1,1070 @@
+[
+ {
+  "key": "c=0.09/0.10/0.23|x=5.0|c=6.0|prod=7.0|acc=5.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   5,
+   6,
+   14
+  ],
+  "b_pacti": 0.0973046875000001,
+  "b_pacti_value_bound": 0.37841796875,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0963281250000001,
+  "b_lattice_value_bound": 0.37841796875,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "2491/25600",
+   "float": 0.0973046875
+  },
+  "closed_form_lattice": {
+   "exact": "1233/12800",
+   "float": 0.096328125
+  },
+  "e_max": {
+   "exact": "29/320",
+   "float": 0.090625
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "31/32",
+   "29/32",
+   "27/32"
+  ],
+  "triples_visited": 32768,
+  "b_tap": {
+   "exact": "147/1600",
+   "float": 0.091875
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "27/1600",
+    "float": 0.016875
+   },
+   {
+    "exact": "1/80",
+    "float": 0.0125
+   },
+   {
+    "exact": "1/64",
+    "float": 0.015625
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "3/128",
+    "float": 0.0234375
+   },
+   {
+    "exact": "3/128",
+    "float": 0.0234375
+   }
+  ],
+  "seconds_pacti": 0.8112,
+  "seconds_enumeration": 0.0008,
+  "sound_b_tap": true,
+  "gap": 0.0066796875000001005,
+  "lattice_slack": 0.0009765625,
+  "within_op_slack": 0.004453125000000099,
+  "cross_op_slack": 0.00125,
+  "lattice_share": 0.14619883040935452,
+  "within_op_share": 0.6666666666666715,
+  "cross_op_share": 0.1871345029239738,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": 9.71445146547012e-17,
+  "tool_slack_lattice": 9.71445146547012e-17,
+  "family": "primary",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=5.0|c=6.0|prod=7.0|acc=6.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   5,
+   6,
+   14
+  ],
+  "b_pacti": 0.0660546875000001,
+  "b_pacti_value_bound": 0.37841796875,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0650781250000001,
+  "b_lattice_value_bound": 0.37841796875,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "1691/25600",
+   "float": 0.0660546875
+  },
+  "closed_form_lattice": {
+   "exact": "833/12800",
+   "float": 0.065078125
+  },
+  "e_max": {
+   "exact": "97/1600",
+   "float": 0.060625
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "31/32",
+   "29/32",
+   "25/32"
+  ],
+  "triples_visited": 32768,
+  "b_tap": {
+   "exact": "97/1600",
+   "float": 0.060625
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "27/1600",
+    "float": 0.016875
+   },
+   {
+    "exact": "1/80",
+    "float": 0.0125
+   },
+   {
+    "exact": "1/64",
+    "float": 0.015625
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "1/128",
+    "float": 0.0078125
+   },
+   {
+    "exact": "1/128",
+    "float": 0.0078125
+   }
+  ],
+  "seconds_pacti": 1.0643,
+  "seconds_enumeration": 0.0009,
+  "sound_b_tap": true,
+  "gap": 0.005429687500000099,
+  "lattice_slack": 0.0009765625,
+  "within_op_slack": 0.004453125000000099,
+  "cross_op_slack": 0.0,
+  "lattice_share": 0.17985611510791039,
+  "within_op_share": 0.8201438848920897,
+  "cross_op_share": 0.0,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": 9.71445146547012e-17,
+  "tool_slack_lattice": 9.71445146547012e-17,
+  "family": "primary",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=5.0|c=8.0|prod=7.0|acc=5.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   23,
+   25,
+   58
+  ],
+  "b_pacti": 0.0756982421875001,
+  "b_pacti_value_bound": 0.401123046875,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0755761718750001,
+  "b_lattice_value_bound": 0.401123046875,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "15503/204800",
+   "float": 0.0756982421875
+  },
+  "closed_form_lattice": {
+   "exact": "7739/102400",
+   "float": 0.075576171875
+  },
+  "e_max": {
+   "exact": "47/640",
+   "float": 0.0734375
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "11/32",
+   "23/32",
+   "11/16"
+  ],
+  "triples_visited": 32768,
+  "b_tap": {
+   "exact": "59/800",
+   "float": 0.07375
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "1/128",
+    "float": 0.0078125
+   },
+   {
+    "exact": "3/320",
+    "float": 0.009375
+   },
+   {
+    "exact": "31/3200",
+    "float": 0.0096875
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "3/128",
+    "float": 0.0234375
+   },
+   {
+    "exact": "3/128",
+    "float": 0.0234375
+   }
+  ],
+  "seconds_pacti": 1.1856,
+  "seconds_enumeration": 0.0067,
+  "sound_b_tap": true,
+  "gap": 0.002260742187500095,
+  "lattice_slack": 0.0001220703125,
+  "within_op_slack": 0.0018261718750001016,
+  "cross_op_slack": 0.0003125,
+  "lattice_share": 0.053995680345570084,
+  "within_op_share": 0.8077753779697734,
+  "cross_op_share": 0.13822894168465943,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": 9.71445146547012e-17,
+  "tool_slack_lattice": 9.71445146547012e-17,
+  "family": "primary",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=5.0|c=8.0|prod=7.0|acc=6.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   23,
+   25,
+   58
+  ],
+  "b_pacti": 0.0444482421875001,
+  "b_pacti_value_bound": 0.401123046875,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0443261718750001,
+  "b_lattice_value_bound": 0.401123046875,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "9103/204800",
+   "float": 0.0444482421875
+  },
+  "closed_form_lattice": {
+   "exact": "4539/102400",
+   "float": 0.044326171875
+  },
+  "e_max": {
+   "exact": "27/640",
+   "float": 0.0421875
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "11/32",
+   "23/32",
+   "11/16"
+  ],
+  "triples_visited": 32768,
+  "b_tap": {
+   "exact": "17/400",
+   "float": 0.0425
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "1/128",
+    "float": 0.0078125
+   },
+   {
+    "exact": "3/320",
+    "float": 0.009375
+   },
+   {
+    "exact": "31/3200",
+    "float": 0.0096875
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "1/128",
+    "float": 0.0078125
+   },
+   {
+    "exact": "1/128",
+    "float": 0.0078125
+   }
+  ],
+  "seconds_pacti": 1.0297,
+  "seconds_enumeration": 0.0005,
+  "sound_b_tap": true,
+  "gap": 0.002260742187500095,
+  "lattice_slack": 0.0001220703125,
+  "within_op_slack": 0.0018261718750000946,
+  "cross_op_slack": 0.0003125,
+  "lattice_share": 0.053995680345570084,
+  "within_op_share": 0.8077753779697704,
+  "cross_op_share": 0.13822894168465943,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": 9.71445146547012e-17,
+  "tool_slack_lattice": 9.71445146547012e-17,
+  "family": "primary",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=6.0|c=6.0|prod=8.0|acc=6.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   5,
+   6,
+   14
+  ],
+  "b_pacti": 0.0633398437499999,
+  "b_pacti_value_bound": 0.384521484375,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0628515624999999,
+  "b_lattice_value_bound": 0.384521484375,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "3243/51200",
+   "float": 0.06333984375
+  },
+  "closed_form_lattice": {
+   "exact": "1609/25600",
+   "float": 0.0628515625
+  },
+  "e_max": {
+   "exact": "19/320",
+   "float": 0.059375
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "57/64",
+   "61/64",
+   "59/64"
+  ],
+  "triples_visited": 262144,
+  "b_tap": {
+   "exact": "97/1600",
+   "float": 0.060625
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "23/1600",
+    "float": 0.014375
+   },
+   {
+    "exact": "3/320",
+    "float": 0.009375
+   },
+   {
+    "exact": "43/3200",
+    "float": 0.0134375
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "3/256",
+    "float": 0.01171875
+   },
+   {
+    "exact": "3/256",
+    "float": 0.01171875
+   }
+  ],
+  "seconds_pacti": 1.123,
+  "seconds_enumeration": 0.0026,
+  "sound_b_tap": true,
+  "gap": 0.003964843749999905,
+  "lattice_slack": 0.00048828125,
+  "within_op_slack": 0.002226562499999904,
+  "cross_op_slack": 0.00125,
+  "lattice_share": 0.12315270935960886,
+  "within_op_share": 0.5615763546797922,
+  "cross_op_share": 0.3152709359605987,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": -9.71445146547012e-17,
+  "tool_slack_lattice": -9.71445146547012e-17,
+  "family": "primary",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=6.0|c=6.0|prod=8.0|acc=7.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   5,
+   6,
+   14
+  ],
+  "b_pacti": 0.0477148437499999,
+  "b_pacti_value_bound": 0.384521484375,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0472265624999999,
+  "b_lattice_value_bound": 0.384521484375,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "2443/51200",
+   "float": 0.04771484375
+  },
+  "closed_form_lattice": {
+   "exact": "1209/25600",
+   "float": 0.0472265625
+  },
+  "e_max": {
+   "exact": "9/200",
+   "float": 0.045
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "63/64",
+   "61/64",
+   "57/64"
+  ],
+  "triples_visited": 262144,
+  "b_tap": {
+   "exact": "9/200",
+   "float": 0.045
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "23/1600",
+    "float": 0.014375
+   },
+   {
+    "exact": "3/320",
+    "float": 0.009375
+   },
+   {
+    "exact": "43/3200",
+    "float": 0.0134375
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "1/256",
+    "float": 0.00390625
+   },
+   {
+    "exact": "1/256",
+    "float": 0.00390625
+   }
+  ],
+  "seconds_pacti": 0.7971,
+  "seconds_enumeration": 0.0018,
+  "sound_b_tap": true,
+  "gap": 0.002714843749999904,
+  "lattice_slack": 0.00048828125,
+  "within_op_slack": 0.002226562499999904,
+  "cross_op_slack": 0.0,
+  "lattice_share": 0.17985611510792004,
+  "within_op_share": 0.82014388489208,
+  "cross_op_share": 0.0,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": -9.71445146547012e-17,
+  "tool_slack_lattice": -9.71445146547012e-17,
+  "family": "primary",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=6.0|c=8.0|prod=8.0|acc=6.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   23,
+   25,
+   58
+  ],
+  "b_pacti": 0.0408178710937499,
+  "b_pacti_value_bound": 0.4075927734375,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0407568359374999,
+  "b_lattice_value_bound": 0.4075927734375,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "16719/409600",
+   "float": 0.04081787109375
+  },
+  "closed_form_lattice": {
+   "exact": "8347/204800",
+   "float": 0.0407568359375
+  },
+  "e_max": {
+   "exact": "247/6400",
+   "float": 0.03859375
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "25/64",
+   "51/64",
+   "11/16"
+  ],
+  "triples_visited": 262144,
+  "b_tap": {
+   "exact": "63/1600",
+   "float": 0.039375
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "1/256",
+    "float": 0.00390625
+   },
+   {
+    "exact": "7/1280",
+    "float": 0.00546875
+   },
+   {
+    "exact": "21/3200",
+    "float": 0.0065625
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "3/256",
+    "float": 0.01171875
+   },
+   {
+    "exact": "3/256",
+    "float": 0.01171875
+   }
+  ],
+  "seconds_pacti": 1.0106,
+  "seconds_enumeration": 0.0025,
+  "sound_b_tap": true,
+  "gap": 0.0022241210937498992,
+  "lattice_slack": 6.103515625e-05,
+  "within_op_slack": 0.001381835937499902,
+  "cross_op_slack": 0.00078125,
+  "lattice_share": 0.027442371020857444,
+  "within_op_share": 0.6212952799121685,
+  "cross_op_share": 0.35126234906697534,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": -9.71445146547012e-17,
+  "tool_slack_lattice": -9.71445146547012e-17,
+  "family": "primary",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=6.0|c=8.0|prod=8.0|acc=7.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   23,
+   25,
+   58
+  ],
+  "b_pacti": 0.025192871093749902,
+  "b_pacti_value_bound": 0.4075927734375,
+  "b_pacti_failure": null,
+  "b_lattice": 0.025131835937499902,
+  "b_lattice_value_bound": 0.4075927734375,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "10319/409600",
+   "float": 0.02519287109375
+  },
+  "closed_form_lattice": {
+   "exact": "5147/204800",
+   "float": 0.0251318359375
+  },
+  "e_max": {
+   "exact": "3/128",
+   "float": 0.0234375
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "25/64",
+   "23/32",
+   "55/64"
+  ],
+  "triples_visited": 262144,
+  "b_tap": {
+   "exact": "19/800",
+   "float": 0.02375
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "1/256",
+    "float": 0.00390625
+   },
+   {
+    "exact": "7/1280",
+    "float": 0.00546875
+   },
+   {
+    "exact": "21/3200",
+    "float": 0.0065625
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "1/256",
+    "float": 0.00390625
+   },
+   {
+    "exact": "1/256",
+    "float": 0.00390625
+   }
+  ],
+  "seconds_pacti": 0.7577,
+  "seconds_enumeration": 0.002,
+  "sound_b_tap": true,
+  "gap": 0.0017553710937499023,
+  "lattice_slack": 6.103515625e-05,
+  "within_op_slack": 0.001381835937499902,
+  "cross_op_slack": 0.0003125,
+  "lattice_share": 0.03477051460361807,
+  "within_op_share": 0.7872044506258573,
+  "cross_op_share": 0.1780250347705245,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": -9.71445146547012e-17,
+  "tool_slack_lattice": -9.71445146547012e-17,
+  "family": "primary",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=5.0|c=6.0|prod=7.0|acc=7.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   5,
+   6,
+   14
+  ],
+  "b_pacti": 0.0504296875000001,
+  "b_pacti_value_bound": 0.37841796875,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0494531250000001,
+  "b_lattice_value_bound": 0.37841796875,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "1291/25600",
+   "float": 0.0504296875
+  },
+  "closed_form_lattice": {
+   "exact": "633/12800",
+   "float": 0.049453125
+  },
+  "e_max": {
+   "exact": "9/200",
+   "float": 0.045
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "31/32",
+   "29/32",
+   "25/32"
+  ],
+  "triples_visited": 32768,
+  "b_tap": {
+   "exact": "9/200",
+   "float": 0.045
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "27/1600",
+    "float": 0.016875
+   },
+   {
+    "exact": "1/80",
+    "float": 0.0125
+   },
+   {
+    "exact": "1/64",
+    "float": 0.015625
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "0",
+    "float": 0.0
+   },
+   {
+    "exact": "0",
+    "float": 0.0
+   }
+  ],
+  "seconds_pacti": 0.7057,
+  "seconds_enumeration": 0.0005,
+  "sound_b_tap": true,
+  "gap": 0.005429687500000099,
+  "lattice_slack": 0.0009765625,
+  "within_op_slack": 0.004453125000000099,
+  "cross_op_slack": 0.0,
+  "lattice_share": 0.17985611510791039,
+  "within_op_share": 0.8201438848920897,
+  "cross_op_share": 0.0,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": 9.71445146547012e-17,
+  "tool_slack_lattice": 9.71445146547012e-17,
+  "family": "exact_adders",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=5.0|c=8.0|prod=7.0|acc=7.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   23,
+   25,
+   58
+  ],
+  "b_pacti": 0.028823242187500098,
+  "b_pacti_value_bound": 0.401123046875,
+  "b_pacti_failure": null,
+  "b_lattice": 0.028701171875000098,
+  "b_lattice_value_bound": 0.401123046875,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "5903/204800",
+   "float": 0.0288232421875
+  },
+  "closed_form_lattice": {
+   "exact": "2939/102400",
+   "float": 0.028701171875
+  },
+  "e_max": {
+   "exact": "43/1600",
+   "float": 0.026875
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "25/32",
+   "23/32",
+   "11/16"
+  ],
+  "triples_visited": 32768,
+  "b_tap": {
+   "exact": "43/1600",
+   "float": 0.026875
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "1/128",
+    "float": 0.0078125
+   },
+   {
+    "exact": "3/320",
+    "float": 0.009375
+   },
+   {
+    "exact": "31/3200",
+    "float": 0.0096875
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "0",
+    "float": 0.0
+   },
+   {
+    "exact": "0",
+    "float": 0.0
+   }
+  ],
+  "seconds_pacti": 0.8657,
+  "seconds_enumeration": 0.0007,
+  "sound_b_tap": true,
+  "gap": 0.0019482421875000981,
+  "lattice_slack": 0.0001220703125,
+  "within_op_slack": 0.0018261718750000981,
+  "cross_op_slack": 0.0,
+  "lattice_share": 0.06265664160400687,
+  "within_op_share": 0.9373433583959931,
+  "cross_op_share": 0.0,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": 9.71445146547012e-17,
+  "tool_slack_lattice": 9.71445146547012e-17,
+  "family": "exact_adders",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=6.0|c=6.0|prod=8.0|acc=8.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   5,
+   6,
+   14
+  ],
+  "b_pacti": 0.0399023437499999,
+  "b_pacti_value_bound": 0.384521484375,
+  "b_pacti_failure": null,
+  "b_lattice": 0.0394140624999999,
+  "b_lattice_value_bound": 0.384521484375,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "2043/51200",
+   "float": 0.03990234375
+  },
+  "closed_form_lattice": {
+   "exact": "1009/25600",
+   "float": 0.0394140625
+  },
+  "e_max": {
+   "exact": "119/3200",
+   "float": 0.0371875
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "63/64",
+   "61/64",
+   "57/64"
+  ],
+  "triples_visited": 262144,
+  "b_tap": {
+   "exact": "119/3200",
+   "float": 0.0371875
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "23/1600",
+    "float": 0.014375
+   },
+   {
+    "exact": "3/320",
+    "float": 0.009375
+   },
+   {
+    "exact": "43/3200",
+    "float": 0.0134375
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "0",
+    "float": 0.0
+   },
+   {
+    "exact": "0",
+    "float": 0.0
+   }
+  ],
+  "seconds_pacti": 0.8181,
+  "seconds_enumeration": 0.0016,
+  "sound_b_tap": true,
+  "gap": 0.002714843749999904,
+  "lattice_slack": 0.00048828125,
+  "within_op_slack": 0.002226562499999904,
+  "cross_op_slack": 0.0,
+  "lattice_share": 0.17985611510792004,
+  "within_op_share": 0.82014388489208,
+  "cross_op_share": 0.0,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": -9.71445146547012e-17,
+  "tool_slack_lattice": -9.71445146547012e-17,
+  "family": "exact_adders",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ },
+ {
+  "key": "c=0.09/0.10/0.23|x=6.0|c=8.0|prod=8.0|acc=8.0",
+  "coefs": [
+   "0.09",
+   "0.10",
+   "0.23"
+  ],
+  "coef_numerators": [
+   23,
+   25,
+   58
+  ],
+  "b_pacti": 0.017380371093749902,
+  "b_pacti_value_bound": 0.4075927734375,
+  "b_pacti_failure": null,
+  "b_lattice": 0.017319335937499902,
+  "b_lattice_value_bound": 0.4075927734375,
+  "b_lattice_failure": null,
+  "closed_form": {
+   "exact": "7119/409600",
+   "float": 0.01738037109375
+  },
+  "closed_form_lattice": {
+   "exact": "3547/204800",
+   "float": 0.0173193359375
+  },
+  "e_max": {
+   "exact": "51/3200",
+   "float": 0.0159375
+  },
+  "e_min": {
+   "exact": "0",
+   "float": 0.0
+  },
+  "argmax_inputs": [
+   "25/64",
+   "23/32",
+   "27/32"
+  ],
+  "triples_visited": 262144,
+  "b_tap": {
+   "exact": "51/3200",
+   "float": 0.0159375
+  },
+  "op_maxima_mult": [
+   {
+    "exact": "1/256",
+    "float": 0.00390625
+   },
+   {
+    "exact": "7/1280",
+    "float": 0.00546875
+   },
+   {
+    "exact": "21/3200",
+    "float": 0.0065625
+   }
+  ],
+  "op_maxima_add": [
+   {
+    "exact": "0",
+    "float": 0.0
+   },
+   {
+    "exact": "0",
+    "float": 0.0
+   }
+  ],
+  "seconds_pacti": 0.8192,
+  "seconds_enumeration": 0.0014,
+  "sound_b_tap": true,
+  "gap": 0.001442871093749902,
+  "lattice_slack": 6.103515625e-05,
+  "within_op_slack": 0.001381835937499902,
+  "cross_op_slack": 0.0,
+  "lattice_share": 0.042301184433167,
+  "within_op_share": 0.957698815566833,
+  "cross_op_share": 0.0,
+  "sound_b_pacti": true,
+  "sound_b_lattice": true,
+  "tool_slack_pacti": -9.71445146547012e-17,
+  "tool_slack_lattice": -9.71445146547012e-17,
+  "family": "exact_adders",
+  "triple": [
+   9,
+   10,
+   23
+  ]
+ }
+]

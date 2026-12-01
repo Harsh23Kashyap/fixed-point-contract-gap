@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <title>Where Pacti's fixed-point error bound loses tightness</title>
+  <meta name="description" content="An independent study of the Pacti paper's fixed-point case study: how the gap between the composed error bound and the exhaustive maximum splits into lattice, within-operation and cross-operation slack.">
+  <script type="module" crossorigin src="/fixed-point-contract-gap/assets/main-B3ViLHAp.js"></script>
+  <link rel="stylesheet" crossorigin href="/fixed-point-contract-gap/assets/main-6ww44BGh.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of the Pacti paper, fixed-point case study</p>
+    <h1>Where Pacti's fixed-point error bound loses tightness</h1>
+  </header>
+  <main id="main">
+    <section class="first" aria-labelledby="q-head">
+      <div class="first-text">
+        <h2 id="q-head">Question</h2>
+        <p>Pacti bounds a fixed-point filter's output error by composing one contract per operation. The paper says the bound is pessimistic because each contract's worst case "might not occur at the same time" (page 18). How much of the gap between that bound and the true worst-case error comes from worst cases of different operations not coinciding, and how much from slack inside single operation contracts?</p>
+
+        <h2>Primary result: 320 configurations whose adders drop 1 or 2 bits</h2>
+        <p class="finding">Median cross-operation share <span class="fig">0.229</span> over 320 of 320 primary configurations from 40 coefficient triples, with a 95 percent cluster-bootstrap interval of 0.169 to 0.287.</p>
+        <p>The sealed target, an interval upper limit below 0.5, is met: most of the gap comes from inside single operations. In 38 of 40 triples the triple's median share is below 0.5.</p>
+        <p class="label">Evidence label: clean rerun, also actual local execution and separately implemented local validation</p>
+
+        <h2>Negative control: 160 exact-adder configurations</h2>
+        <p>When the adders drop no bits, B_T equals E exactly in 160 of 160 configurations, so the cross-operation share is 0 in each, as the protocol requires.</p>
+        <p class="label">Evidence label: clean rerun</p>
+
+        <p><a class="action" href="#bench">Open the case bench</a></p>
+      </div>
+      <div class="first-case" id="saved-case" aria-live="off"></div>
+    </section>
+
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results (data.json) could not be loaded, so the chart and the case bench are not shown. The text on this page does not depend on it.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+
+    <div id="app" hidden>
+      <section class="strip-section" aria-labelledby="strip-head">
+        <h2 id="strip-head">Primary settings, 40 triples: each triple's median cross-operation share</h2>
+        <div id="strip" class="scroll-region" role="region" aria-label="Strip chart of 40 triple medians" tabindex="0"></div>
+        <p class="caption">Each dot is one triple's median over its 8 primary settings. 38 of 40 sit below the 0.5 target; the two above are (27, 36, 11) at 0.511 and (10, 43, 43) at 0.594. The shaded band is the 95 percent interval of the overall median, 0.169 to 0.287, and the dark tick is the median, 0.229.</p>
+      </section>
+    </div>
+
+      <div class="halves">
+        <section aria-labelledby="paper-head">
+          <h2 id="paper-head">The paper: Pacti, fixed-point case study</h2>
+          <h3>What it set out to do</h3>
+          <p>Pacti is a tool for assume-guarantee contracts. In its fixed-point case study each multiplier and each truncating adder gets its own contract, and Pacti composes them into one bound on a filter's output error.</p>
+          <h3>Its method in plain terms</h3>
+          <p>A contract says: if this operation's inputs stay inside given bounds, the error it adds is at most a constant. Pacti chains the contracts and removes the internal signals, which leaves one bound on the output error, called B_P here. The paper compares that bound with the largest error found by trying inputs.</p>
+          <h3>Reproduction: the released notebook's two-adder circuit and filter</h3>
+          <p>An independent reimplementation of the paper's contracts, composed by Pacti at commit 8892ecb, reproduces every saved number of the released case-study notebook: x5a ≤ 5.8125, x5e ≤ 0.1875 and word length x3n = 6 for the two-adder circuit, and a filter bound of 315/4096 = 0.076904296875.</p>
+          <p>Over all 262,144 input triples the filter's exhaustive maximum error is 11/160 = 0.06875, the same value the notebook's loop reaches over 41,664 increasing triples (15.9 percent of the inputs).</p>
+          <p class="label">Evidence label: actual local execution</p>
+          <p>Every notebook number matched. Two numbers printed in the paper's text match a different setup, listed under reproduction details below.</p>
+        </section>
+
+        <section aria-labelledby="ours-head">
+          <h2 id="ours-head">Our extension: 480 configurations from 40 sealed triples</h2>
+          <h3>What we measured</h3>
+          <p>The gap between B_P and E, the exhaustive maximum error, splits into three parts. Lattice slack is B_P minus B_L, where B_L tightens each multiplier's truncation constant to the product lattice. Within-operation slack is B_L minus B_T, where B_T sums each operation's exact maximum error on its own. Cross-operation slack is B_T minus E. The cross-operation share S is (B_T minus E) divided by (B_P minus E).</p>
+          <p>The 40 triples come from a seeded rule fixed in a local seal before any evaluation configuration was computed. Each triple is crossed with 8 primary word-length settings and 4 exact-adder settings, 480 configurations in all.</p>
+          <p class="label">Evidence label: locally frozen</p>
+          <h3>Secondary, descriptive: the same 320 primary configurations</h3>
+          <p>These carry no test. The median lattice share is 0.172 (interval 0.132 to 0.254) and the median within-operation share is 0.505 (interval 0.435 to 0.575).</p>
+          <h3>By setting: the 8 primary word-length settings</h3>
+          <p>The median cross-operation share runs from 0.108 (6-bit inputs, 8-bit coefficients, adders that drop 1 bit) to 0.410 (6-bit inputs, 6-bit coefficients, adders that drop 2 bits). In 4 of 4 input and coefficient pairs, adders that drop 2 bits give a higher median than adders that drop 1 bit.</p>
+          <h3>Single primary configurations</h3>
+          <p>Across single configurations, the cross-operation share ranges from 0 to 0.939.</p>
+          <p class="label">Evidence label: clean rerun</p>
+        </section>
+      </div>
+
+      <section id="bench" class="bench" aria-labelledby="bench-head" tabindex="-1" hidden>
+        <h2 id="bench-head">Case bench: the 480 saved configurations</h2>
+        <p class="bench-intro">Pick a triple and a word-length setting to see that configuration's bounds and gap ruler, compare it with a second setting of the same triple, and export the pair. The export carries the package version, the data hash and the claim ids, and <code>website/tools/check_export.py</code> checks it against the saved results.</p>
+        <div class="bench-grid">
+          <div class="bench-col">
+            <h3 id="triple-head">Coefficient triple</h3>
+            <p class="hint">Coefficients are the triple read as hundredths. The figure is the triple's median share over its 8 primary settings.</p>
+            <div id="triples" class="triple-list scroll-y" role="group" aria-labelledby="triple-head"></div>
+          </div>
+          <div class="bench-col bench-main">
+            <h3 id="setting-head">Word-length setting</h3>
+            <p class="hint">Cells are bits: inputs, coefficients, products and adder outputs. Hatched cells are bits the adders drop.</p>
+            <div id="settings" class="setting-grid" role="group" aria-labelledby="setting-head"></div>
+            <div class="walk">
+              <button id="play" type="button">Play the 8 primary settings</button>
+              <button id="pause" type="button">Pause</button>
+              <span id="playstate" class="muted" aria-live="polite">stopped</span>
+              <p id="reduced-note" class="muted" hidden>Motion is reduced, so the walk-through is off; the setting cells step through the same views.</p>
+            </div>
+            <div id="evidence" class="evidence" aria-live="polite"></div>
+            <div class="compare-bar">
+              <label for="compare">Compare with</label>
+              <select id="compare"></select>
+            </div>
+            <div id="compare-out" class="evidence compare" aria-live="polite"></div>
+            <p><button id="export" type="button">Export this comparison (JSON)</button></p>
+            <p class="hint">Case values come from results/extension/run-1 through the validated projection; B_P and B_L are Pacti's floats, equal to the closed forms shown within 2.9e-16.</p>
+          </div>
+        </div>
+      </section>
+
+    <section class="disclosures" aria-labelledby="more-head">
+      <h2 id="more-head">Details</h2>
+      <details>
+        <summary>About the application</summary>
+        <p>The bench reads one file, data.json, which a build script writes only from validated results and only after checking that each validation passed and that its input files still have the recorded sha256. A second script compares every projected field back to the result files. The export holds the two selected configurations as saved, their cross-operation shares and the difference between them. The checker recomputes the data hash, confirms the claim ids, finds each configuration in the result files, compares every field and recomputes S from the bounds.</p>
+      </details>
+      <details>
+        <summary>Extension details: definitions, cohort and test</summary>
+        <p>B_P is the bound Pacti composes from the paper's per-operation contracts, B_T is the sum of the exact maximum error of each operation on its own, and E is the exhaustive maximum error over every input triple, computed in exact integer arithmetic. The cross-operation share S is (B_T minus E) divided by (B_P minus E).</p>
+        <p>The sign test over triples: in 38 of 40 the median share is below 0.5, exact two-sided p = 1.5e-9.</p>
+        <h3>Interval: cluster order in the bootstrap</h3>
+        <p>The interval moves at the third decimal with the order in which the bootstrap draws triples: 0.169 to 0.287 in sorted order, as recorded, and 0.168 to 0.295 in cohort order. The protocol does not fix the order, and the verdict is the same in both.</p>
+        <p class="label">Evidence label: separately implemented local validation</p>
+      </details>
+      <details>
+        <summary>Reproduction details: setup differences from the paper's text</summary>
+        <h3>The filter's word lengths</h3>
+        <p>The paper does not state the filter's word lengths. With the notebook's setting the bound and the exhaustive maximum are 0.0769 and 0.06875; the paper prints 0.769 and 0.688, about ten times these values, which is read here as a lost decimal place, an inference the authors have not confirmed.</p>
+        <h3>The two-adder circuit's input bound</h3>
+        <p>The two-adder bound x5a ≤ 5.8125 needs the notebook's input bound x4 ≤ 0.0625; the paper's text gives x4 ≤ 0.03125, which yields x5a ≤ 5.78125. Word length x3n = 6 under both.</p>
+        <h3>The paper's own filter: coefficients 0.2, 0.6 and 0.2, 6-bit signals</h3>
+        <p>Every signal has 6 bits and no integer bits, and the adders drop no bits. The gap of 167/20480 = 0.008154296875 splits into 21.0 percent lattice slack, 79.0 percent within-operation slack and 0 cross-operation slack, so this filter behaves like the negative control.</p>
+        <p class="label">Evidence label: actual local execution</p>
+      </details>
+      <details>
+        <summary>Methods and limits</summary>
+        <p>Only 3-tap direct-form filters with unsigned truncating arithmetic, no integer bits, 5- or 6-bit inputs and 6- or 8-bit coefficients were tested; signed or rounding arithmetic, longer filters and wider inputs were not.</p>
+        <p>B_T is the tightest bound only among per-operation contracts with a constant error term. Contracts that track relations between operations were not tried.</p>
+        <p>The paper's phrase "might not occur at the same time" can also cover the two worst-case terms inside one multiplier contract. Under that reading the within-operation share (median 0.505) is non-coincidence too, and only the lattice share (median 0.172) falls outside the paper's explanation. The protocol fixed the cross-operation reading before the run, but the paper's wording does not settle which reading the authors meant.</p>
+        <p>The freeze is a local sha256 seal, not a public pre-registration.</p>
+      </details>
+      <details>
+        <summary>Evidence and how each label was earned</summary>
+        <p>No bound fell below E in any of the 480 configurations, Pacti composition failed in 0 of 320 primary configurations, and Pacti's bounds equal the closed-form sums of the contract constants within 2.9e-16.</p>
+        <p>A separately written validator, which does not import the study code, recomputed E, B_T and both closed forms from first principles in 480 of 480 configurations, passed 32 of 32 checks on the first run and 31 of 31 on the rerun, and rejected 15 of 15 planted corruptions on each.</p>
+        <p>A clean rerun in a fresh environment built from the lockfile matched the first run, with 0 differences over 480 configuration rows and 25,565 compared values.</p>
+        <p>The validator checked Pacti's bounds against closed-form sums of the contract constants, not by a second Pacti composition, and it was written by an agent from the same model family as the study code, so it is not independent replication.</p>
+        <p>The sealed run took 216.1 s of wall time on a laptop CPU for 480 configurations. Timing is descriptive and was not compared between runs.</p>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <ul>
+          <li>Paper: "Pacti: Scaling Assume-Guarantee Reasoning for System Analysis and Design", arXiv <a href="https://arxiv.org/abs/2303.17751v1">2303.17751v1</a>; journal version in ACM Transactions on Cyber-Physical Systems, DOI <a href="https://doi.org/10.1145/3704736">10.1145/3704736</a>, not fetched.</li>
+          <li>Pacti, BSD-3-Clause, used at commit 8892ecb as a library. The case-study repositories have no license file, so no code from them is copied; the contracts were reimplemented from the paper's equations.</li>
+          <li>Overpass and Overpass Mono fonts, SIL Open Font License 1.1, bundled through Fontsource.</li>
+          <li>Design review method: Unslop by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Pacti: Scaling Assume-Guarantee Reasoning for System Analysis and Design"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/fixed-point-contract-gap">Source and supplied research evidence</a></p></body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "Pacti: Scaling Assume-Guarantee Reasoning for System Analysis and Design",
+    "version": "arXiv 2303.17751v1 (31 Mar 2023); journal version DOI 10.1145/3704736 not read",
+    "url": "https://arxiv.org/pdf/2303.17751v1",
+    "pdf_sha256": "cfe70e95b6220067f1a25cbbaa00b19aaaa24c78f71d68723d18173c09a9d84f"
+  },
+  "pages_total": 22,
+  "pages_read": 22,
+  "figures_total": 5,
+  "figures_inspected": [
+    {"figure": "Fig. 1", "page": 9, "how": "page image at 70 dpi"},
+    {"figure": "Fig. 2", "page": 10, "how": "page image at 70 dpi"},
+    {"figure": "Fig. 3", "page": 12, "how": "page image at 70 dpi"},
+    {"figure": "Fig. 4", "page": 15, "how": "cropped image at 200 dpi"},
+    {"figure": "Fig. 5", "page": 16, "how": "cropped image at 200 dpi"},
+    {"figure": "Algorithm 1", "page": 7, "how": "extracted text, pages 7 and 8"}
+  ],
+  "code": {
+    "repo": "https://github.com/pacti-org/cs-digital-signal-processing (case study) and https://github.com/pacti-org/pacti (library)",
+    "commit": "cs-digital-signal-processing 4241952f2bbe29f01d2c45d320a0ce1f276cf893; pacti 8892ecb72ee70215571be350850f15cfe3674fa0 (the commit the case study pins)",
+    "license": "pacti: BSD 3-Clause LICENSE file, Copyright (c) 2023 California Institute of Technology. cs-digital-signal-processing: pyproject.toml declares BSD-3-Clause but the repository has no LICENSE file, so it is treated as private-only.",
+    "files_read": [
+      {"path": "cs-digital-signal-processing/dsp_wl.ipynb (all 60 cells: 815 code lines, 206 markdown lines, and the saved outputs)", "lines": 1021},
+      {"path": "cs-digital-signal-processing/tool.py", "lines": 222},
+      {"path": "pacti/src/pacti/iocontract/iocontract.py lines 326-400 and 486-784", "lines": 374},
+      {"path": "pacti/src/pacti/terms/polyhedra/polyhedra.py lines 580-1410", "lines": 831},
+      {"path": "pacti/src/pacti/contracts/polyhedral_iocontract.py lines 117-220", "lines": 104},
+      {"path": "pacti/src/pacti/terms/polyhedra/serializer.py lines 71-91 (number formatting only)", "lines": 21}
+    ]
+  },
+  "excluded": [
+    {"path": "pacti/src/pacti/iocontract/iocontract.py lines 1-325 and 401-485", "reason": "Var, Term and TermList base classes, printing, renaming and copying; the reproduced component depends on their behavior only through compose, quotient and refines, which were read"},
+    {"path": "pacti/src/pacti/terms/polyhedra/polyhedra.py lines 1-579", "reason": "PolyhedralTerm arithmetic, sympy conversion and solve_for_variables; checked through outputs at the baseline stage rather than read line by line, to stay near the 3,000-line budget"},
+    {"path": "pacti/src/pacti/terms/polyhedra/serializer.py (other lines), terms/polyhedra/syntax/grammar.py, terms/polyhedra/syntax/data.py", "reason": "string parsing and printing; the case study builds contracts from dicts"},
+    {"path": "pacti/src/pacti/iocontract/compundiocontract.py and contracts/polyhedral_iocontract.py lines 1-116 and 221-303", "reason": "compound (disjunctive) contracts and string constructors, not used by the signal processing case study"},
+    {"path": "pacti/src/pacti/utils/ (plots.py, fileio.py, lists.py, errors.py)", "reason": "plotting, file I/O and small list helpers"},
+    {"path": "cs-digital-signal-processing/dsl_wl_scalability.ipynb (538 code lines), pacti_counters.py, cpu_usage_plot.py", "reason": "wall-clock scalability study and its instrumentation; timing studies are out of scope for this package"},
+    {"path": "cs-digital-signal-processing/duties.py, Makefile, config/", "reason": "build and lint tasks"},
+    {"path": "pacti-org/cs-vehicle-perception, cs-biocircuits, cs-multiagent-planning", "reason": "case studies 5.1 to 5.3 are not the reproduced component; cloned only to check licenses and sizes"},
+    {"path": "pacti main branch at 72dece07032d40d0bb2b65ca7f39096ab37a1f84", "reason": "2026 code with the GR(1) extension; the case study pins 8892ecb"}
+  ],
+  "open_questions": [
+    "The paper reports the 3-tap filter bound as 0.769 against 0.688 from enumeration; the released notebook prints add_out2_e <= 0.0769 and 0.06874999999999998. Is the paper off by a factor of 10, or did it use different word lengths?",
+    "The notebook's enumeration uses itertools.combinations(range(64), 3), which visits 41,664 of the 64^3 = 262,144 input triples (15.9 percent) and never repeats a value. What is the maximum error over all 262,144 triples, and does it still stay below the contract bound?",
+    "The paper says the inputs were limited to x1 <= 2, x2 <= 3.75 and x4 <= 0.03125, but its own output bound x5a <= 5.8125 equals 2 + 3.75 + 0.0625, and the notebook uses p4 = 0.0625. Which value is right?",
+    "The paper writes the input contract for x1 as 0 <= x1a <= 7.75, but Fig. 5a gives x1 the word length (5, 2), whose maximum is 3.875; 7.75 is the maximum for (5, 3).",
+    "The notebook markdown gives the ideal addition width as max(xn, yn - yp + xp) + min(0, xp - yp) + 1, while the code subtracts the min term. The code matches the printed ideal widths; which formula does the paper's equation (6) intend?",
+    "The journal version (TCPS 2025, DOI 10.1145/3704736) was not read because dl.acm.org blocks scripts. Do its signal processing numbers differ from arXiv v1?",
+    "Pacti prints numbers with 4 significant digits (serializer.py, format .4g). The exact composed bounds should be read from the term objects, not the printed strings, at the baseline stage."
+  ]
+}

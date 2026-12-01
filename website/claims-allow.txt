@@ -1,0 +1,10 @@
+# Structural numbers on the site that are identifiers or license versions, not results.
+# arXiv identifier 2303.17751v1 of the Pacti paper
+2303
+# DOI 10.1145/3704736 of the journal version
+10.1145
+3704736
+# SIL Open Font License 1.1 (fonts)
+1.1
+# CC BY 4.0 (Unslop design method credit)
+4.0

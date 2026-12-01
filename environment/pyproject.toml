@@ -1,0 +1,16 @@
+[project]
+name = "study-008-env"
+version = "0.1.0"
+description = "Pinned environment for the fixed-point error bound study on Pacti 8892ecb"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pacti @ git+https://github.com/pacti-org/pacti@8892ecb72ee70215571be350850f15cfe3674fa0",
+    "numpy==1.25.2",
+    "scipy==1.11.2",
+    "sympy==1.12",
+    "matplotlib==3.7.2",
+    "pytest==7.4.2",
+]
+
+[tool.uv]
+package = false

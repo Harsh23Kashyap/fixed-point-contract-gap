@@ -1,0 +1,21 @@
+{
+ "verdict": "inconclusive: below the precision floor",
+ "cross_op_share": {
+  "median": 0.13992256194091152,
+  "ci95": [
+   0.10810810810811508,
+   0.24999999999987557
+  ],
+  "clusters": 6,
+  "rows": 48
+ },
+ "sign_test": {
+  "below": 6,
+  "above": 0,
+  "non_tied": 6,
+  "p_value": 0.03125
+ },
+ "unsound_rows": 0,
+ "pacti_failure_fraction": 0.0
+}
+python3 -m prt heavy --   --slice dev  35.69s user 6.75s system 86% cpu 48.786 total

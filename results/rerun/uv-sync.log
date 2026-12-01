@@ -1,0 +1,39 @@
+Using CPython 3.11.15 interpreter at: /opt/homebrew/opt/python@3.11/bin/python3.11
+Creating virtual environment at: .venv
+   Updating https://github.com/pacti-org/pacti (8892ecb72ee70215571be350850f15cfe3674fa0)
+Downloading fonttools (3.6MiB)
+Downloading numpy (13.4MiB)
+Downloading pillow (4.6MiB)
+Downloading sympy (5.5MiB)
+Downloading matplotlib (7.0MiB)
+Downloading scipy (28.2MiB)
+    Updated https://github.com/pacti-org/pacti (8892ecb72ee70215571be350850f15cfe3674fa0)
+   Building pacti @ git+https://github.com/pacti-org/pacti@8892ecb72ee70215571be350850f15cfe3674fa0
+      Built pacti @ git+https://github.com/pacti-org/pacti@8892ecb72ee70215571be350850f15cfe3674fa0
+ Downloaded fonttools
+ Downloaded pillow
+ Downloaded sympy
+ Downloaded matplotlib
+ Downloaded numpy
+ Downloaded scipy
+Prepared 19 packages in 5m 34s
+Installed 19 packages in 2.23s
+ + contourpy==1.3.3
+ + cycler==0.12.1
+ + fonttools==4.69.1
+ + iniconfig==2.3.1
+ + kiwisolver==1.5.1
+ + matplotlib==3.7.2
+ + mpmath==1.4.1
+ + numpy==1.25.2
+ + packaging==26.4
+ + pacti==1.0.0a0 (from git+https://github.com/pacti-org/pacti@8892ecb72ee70215571be350850f15cfe3674fa0)
+ + pillow==13.0.0
+ + pluggy==1.7.0
+ + pyparsing==3.0.9
+ + pytest==7.4.2
+ + python-dateutil==4.0.0
+ + scipy==1.11.2
+ + sympy==1.12
+ + typing-extensions==4.16.0
+ + tzdata==2026.6

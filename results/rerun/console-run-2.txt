@@ -1,0 +1,23 @@
+invoked 2026-12-01T12:54:54+0530
+{
+ "verdict": "H1 supported: most of the gap comes from inside single operations",
+ "cross_op_share": {
+  "median": 0.22899864300892941,
+  "ci95": [
+   0.1686432439938884,
+   0.28736465973510544
+  ],
+  "clusters": 40,
+  "rows": 320
+ },
+ "sign_test": {
+  "below": 38,
+  "above": 2,
+  "non_tied": 40,
+  "p_value": 1.4933903003111482e-09
+ },
+ "unsound_rows": 0,
+ "pacti_failure_fraction": 0.0
+}
+exit_code 0
+finished 2026-12-01T13:09:36+0530

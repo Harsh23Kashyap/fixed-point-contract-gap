@@ -1,0 +1,196 @@
+{
+ "pairs": [
+  {
+   "name": "light text on bg",
+   "fg": "#1c1d1f",
+   "bg": "#f4f4f1",
+   "kind": "text"
+  },
+  {
+   "name": "light text on surf",
+   "fg": "#1c1d1f",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light sec on bg",
+   "fg": "#46484d",
+   "bg": "#f4f4f1",
+   "kind": "text"
+  },
+  {
+   "name": "light sec on surf",
+   "fg": "#46484d",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on bg",
+   "fg": "#5d6067",
+   "bg": "#f4f4f1",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on surf",
+   "fg": "#5d6067",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on bg",
+   "fg": "#7a4b00",
+   "bg": "#f4f4f1",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on surface",
+   "fg": "#7a4b00",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light dark text on accent fill",
+   "fg": "#1c1d1f",
+   "bg": "#ffc670",
+   "kind": "text"
+  },
+  {
+   "name": "light control border on bg",
+   "fg": "#8a8d94",
+   "bg": "#f4f4f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on surface",
+   "fg": "#8a8d94",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on bg",
+   "fg": "#1c1d1f",
+   "bg": "#f4f4f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light within-operation segment on surface",
+   "fg": "#46484d",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light lattice hatch on surface",
+   "fg": "#8a8d94",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light accent segment outline on surface",
+   "fg": "#7a4b00",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light strip dot on surface",
+   "fg": "#1c1d1f",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on bg",
+   "fg": "#ececea",
+   "bg": "#17181b",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on surf",
+   "fg": "#ececea",
+   "bg": "#202125",
+   "kind": "text"
+  },
+  {
+   "name": "dark sec on bg",
+   "fg": "#c4c5c9",
+   "bg": "#17181b",
+   "kind": "text"
+  },
+  {
+   "name": "dark sec on surf",
+   "fg": "#c4c5c9",
+   "bg": "#202125",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on bg",
+   "fg": "#a3a5ab",
+   "bg": "#17181b",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on surf",
+   "fg": "#a3a5ab",
+   "bg": "#202125",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on bg",
+   "fg": "#ffc670",
+   "bg": "#17181b",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on surface",
+   "fg": "#ffc670",
+   "bg": "#202125",
+   "kind": "text"
+  },
+  {
+   "name": "dark dark text on accent fill",
+   "fg": "#1c1d1f",
+   "bg": "#ffc670",
+   "kind": "text"
+  },
+  {
+   "name": "dark control border on bg",
+   "fg": "#7d8088",
+   "bg": "#17181b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on surface",
+   "fg": "#7d8088",
+   "bg": "#202125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on bg",
+   "fg": "#ececea",
+   "bg": "#17181b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark within-operation segment on surface",
+   "fg": "#c4c5c9",
+   "bg": "#202125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark lattice hatch on surface",
+   "fg": "#7d8088",
+   "bg": "#202125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark accent segment outline on surface",
+   "fg": "#ffc670",
+   "bg": "#202125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark strip dot on surface",
+   "fg": "#ececea",
+   "bg": "#202125",
+   "kind": "ui"
+  }
+ ]
+}

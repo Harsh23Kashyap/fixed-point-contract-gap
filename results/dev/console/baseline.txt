@@ -1,0 +1,102 @@
+{
+ "ok": true,
+ "seconds": 2.16,
+ "result": {
+  "versions": {
+   "python": "3.11.15",
+   "numpy": "1.25.2",
+   "scipy": "1.11.2",
+   "sympy": "1.12"
+  },
+  "two_adder_unbounded": {
+   "composed": false,
+   "message": "Could not eliminate variables ['p2_a', 'p2_e', 'p5_a', 'p5_e'] by refining the assumptions [ p2_a <= 4.125 ] using guarantees [ p2_a <= 7.75 -p2_a <= 0 p2_e = 0 ]"
+  },
+  "two_adder_p4_0.0625": {
+   "x5a_bound": 5.8125,
+   "x5e_bound": 0.1875,
+   "guarantees": [
+    "1.0*p5_a <= 5.8125",
+    "1.0*p5_e <= 0.1875"
+   ],
+   "word_length_x3n": 6,
+   "tried": [
+    [
+     5,
+     false
+    ],
+    [
+     6,
+     true
+    ]
+   ],
+   "seconds": 0.2458
+  },
+  "two_adder_p4_0.03125": {
+   "x5a_bound": 5.78125,
+   "x5e_bound": 0.1875,
+   "guarantees": [
+    "1.0*p5_a <= 5.78125",
+    "1.0*p5_e <= 0.1875"
+   ],
+   "word_length_x3n": 6,
+   "tried": [
+    [
+     5,
+     false
+    ],
+    [
+     6,
+     true
+    ]
+   ],
+   "seconds": 0.2308
+  },
+  "filter": {
+   "b_pacti": 0.076904296875,
+   "b_pacti_value_bound": 0.95361328125,
+   "b_lattice": 0.07519531249999978,
+   "guarantees": [
+    "1.0*add_out2_e <= 0.076904296875",
+    "1.0*add_out2_a <= 0.95361328125"
+   ],
+   "closed_form": "315/4096",
+   "closed_form_lattice": "77/1024",
+   "exhaustive": {
+    "max_error": "11/160",
+    "argmax_inputs": [
+     "53/64",
+     "37/64",
+     "53/64"
+    ],
+    "triples_visited": 262144,
+    "min_error": "0"
+   },
+   "notebook_replay": {
+    "max_error": "11/160",
+    "argmax_inputs": [
+     "53/64",
+     "57/64",
+     "29/32"
+    ],
+    "triples_visited": 41664,
+    "min_error": null
+   },
+   "exhaustive_float": 0.06875,
+   "replay_float": 0.06875,
+   "per_op_mult": [
+    "1/40",
+    "3/160",
+    "1/40"
+   ],
+   "per_op_add": [
+    "0",
+    "0"
+   ],
+   "b_tap": "11/160",
+   "seconds_pacti": 0.3958,
+   "seconds_enumeration": 0.0032
+  }
+ }
+}
+python3 -m prt heavy --    1.49s user 0.28s system 75% cpu 2.369 total

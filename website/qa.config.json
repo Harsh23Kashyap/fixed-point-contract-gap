@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-008-bench"],
+  "colorSchemes": ["dark"],
+  "steps": [
+    {"name": "choose triple 27 36 11", "actions": [{"click": "#triples .triple:has-text('(27, 36, 11)')"}], "expect": [{"text": ["#evidence-head", "Triple \\(27, 36, 11\\)"]}]},
+    {"name": "choose a setting", "actions": [{"click": "#settings .setting[data-i='4']"}], "expect": [{"text": ["#evidence-head", "6-bit inputs, 6-bit coefficients, adders drop 2"]}, {"count": ["#settings .setting[aria-pressed='true']", 1]}]},
+    {"name": "compare with another setting", "actions": [{"select": ["#compare", "8"]}], "expect": [{"text": ["#compare-result", "Cross-operation share [0-9.]+ here, 0.000 there"]}]},
+    {"name": "open reproduction details", "actions": [{"click": "details:nth-of-type(3) summary"}], "expect": [{"visible": "details:nth-of-type(3) h3"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#reduced-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

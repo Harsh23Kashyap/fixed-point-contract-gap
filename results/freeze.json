@@ -1,0 +1,17 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T12:21:54+0530",
+ "files": {
+  "PROTOCOL.md": "cd1a1bf7ff444bee70adb9f80b2044d62f3bcdad9e1c4d125acfcd1ec25def97",
+  "environment/pyproject.toml": "c98177322c8e3bb6916e85034251ccf3c9f923d84f01698c2856160c9255d02a",
+  "environment/uv.lock": "fd608bebadaa1ab7d79d6b75c559da584577d392ff05e368ca87d9054713ad89",
+  "scripts/_guard.py": "3697c6bff995b43e7311b016a563b24a485fd9dfdc5a8956814b7b4581e53f3b",
+  "scripts/run_baseline.py": "1d2fcaa1ffc26579b8766a96030df49fec5a395537e0110b952660f6103991bf",
+  "scripts/run_study.py": "f8cd44b899783c4243817b66492d637f0912b5315a2155d67f16bdf92d47cc24",
+  "src/fxp_contracts.py": "419edf552f9f21cbca193076033a3276d3458f0b61097ab8d1d258545dadf39e",
+  "src/fxp_sim.py": "5e465a11bdac1b2c497694e5978c6acab46f4c32a531d5c59f51f6f39851e099",
+  "src/study.py": "d076b4fe5aa0248c91f90e9ec91ce44bd6b2a8542ed253d902652ed1ba5e2fbe",
+  "tests/test_fxp.py": "390b4862a7bb3c33198493cc270a8e87c718f6fa74bd818d4547021fab778911",
+  "tests/test_runner.py": "8600a8af48a06967544d149a7f06156e31ed851003d6f886588f40209c9b9b69"
+ }
+}

@@ -1,0 +1,667 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "run": "run-1",
+ "inputs": {
+  "results/extension/run-1/group-000.json": "74a5080955bc676fd3f77678eed0f844a7ede9f83052726ff428ec513a9d74de",
+  "results/extension/run-1/group-001.json": "3635adc8d98910c15d5c15761a2381dec649a3e79c93277b4ae96d638256d2c4",
+  "results/extension/run-1/group-002.json": "bdd07d7c0afc2058e39f6aef2fe445b391b72d642570ba91a11e51c929e6ec22",
+  "results/extension/run-1/group-003.json": "c101ab98242aebb602ceaa70d3353343b6f4dbc161980276a2661769694d559a",
+  "results/extension/run-1/group-004.json": "2c2546864f09d2c19f0a4def0b1d12a2a52c47361212107292595bab6c047277",
+  "results/extension/run-1/group-005.json": "266a52697014fe97448a221cb6e84461f0e04d24012277aca63384934cab23ac",
+  "results/extension/run-1/group-006.json": "fe190f164acdb636c98dd680e1d68fb859ff7a483acbc04a196561bcb17cde6e",
+  "results/extension/run-1/group-007.json": "17cbad57b9fd079b72bbfa5b65c1744324b542635d552e7b9c4ed5bc36d1de31",
+  "results/extension/run-1/group-008.json": "220bda3d3b992638983b21f7580ebeaee9e51bace50dd9d5f74138b161a5dda8",
+  "results/extension/run-1/group-009.json": "9844810239a59ec7f2a79c3ec750beefaebb837e224cae7cb77738fa572e06bf",
+  "results/extension/run-1/group-010.json": "8eefeeffa11a9b1019594d9f74b9b8bcc6748b5dd145c5f82383689e84b769c5",
+  "results/extension/run-1/group-011.json": "f2247cf14fa5d2d2b83c476becf0c3c9842aac2037759a33aa14b2173d6681fb",
+  "results/extension/run-1/group-012.json": "1f402e01d0034bf7d720d10dded6320b2a56fbc7558837e60be814163bd2ed5d",
+  "results/extension/run-1/group-013.json": "f403ff11a1b014d087aed0e4fbe0fc48d37491985a39b3f775d5527729dba336",
+  "results/extension/run-1/group-014.json": "4cc22cd04bcdc1b08bde4e5bb5ad48ada1be5d264918c61fa4e293a0906b87f1",
+  "results/extension/run-1/group-015.json": "a46e7dd9541e866972e9cad0ca4dd1fb6536458d63a536df01cfe6801157d651",
+  "results/extension/run-1/group-016.json": "73e257f3ed816327e7da7db9d905a328c657fb58430e7056fb5010209b07fa63",
+  "results/extension/run-1/group-017.json": "d081a4ba676cb729d0ee14ff974b91c83e78178088e495de10d502be27aaf896",
+  "results/extension/run-1/group-018.json": "b11253944c542e373f7bfb9336adcd59d20ced6305ee4d2330541d60e05e0706",
+  "results/extension/run-1/group-019.json": "73f053d3de284657244ce5ef9214c73e2d2900473197ef28e8727671cb7701d1",
+  "results/extension/run-1/group-020.json": "5ae8d5c5c9dc45a811b3b157b0999ab332faa7293ba0ff582f42a9d120c43582",
+  "results/extension/run-1/group-021.json": "7475912ea988a017b8d4545b34678cbdd28919f949f0659eab5bdb53068e5906",
+  "results/extension/run-1/group-022.json": "3e0e3f8bd0faffb0ce311e72f771a4683672d32d1701b05da88a5cc52861efcf",
+  "results/extension/run-1/group-023.json": "a3cecf513e202c3affe3880a719b2565fe8a23c5d1e43d2a3b77b9187f158957",
+  "results/extension/run-1/group-024.json": "5a198402a504e33c633226e959a85544dc099dc4aea74c6e8c49c17182dc04b5",
+  "results/extension/run-1/group-025.json": "c035398cfaac6f3d8ebd84deed28f6f40858969735eba0c8117bf0f1b01cce94",
+  "results/extension/run-1/group-026.json": "dcd4ab2f24f5db119d86adcbcdffec0bd5cc399fd4964705bb34fc127e738817",
+  "results/extension/run-1/group-027.json": "4c4470dd85ab586a0bf7e7f95cf42b2216981f036677aeacb6a8467fe2c94841",
+  "results/extension/run-1/group-028.json": "24615f9e06f64a97919abf786a194886b4e3986955310e64c8e73ccc3c5564d7",
+  "results/extension/run-1/group-029.json": "a0f67b640be9ff7017afc444ba9362609aa36784de440ddc414e07799193b290",
+  "results/extension/run-1/group-030.json": "8584c4440da89104444b7f57f735950dec575ffc24516cc38d4e8b9bfbb2d18d",
+  "results/extension/run-1/group-031.json": "4b2f670c5dde188737ac4eb74b1c3074ad504e8b1f4d3f201458cd1502678dec",
+  "results/extension/run-1/group-032.json": "1ef9a06f97ff18d5fedc7ef3375c2b33a49d4e0f13d90a3df8d1faaaffe63658",
+  "results/extension/run-1/group-033.json": "14416cc920f3393b796f176cd1e4f17474aaf54e12d56ff7fb08baaf785459fb",
+  "results/extension/run-1/group-034.json": "f36a6d60decf76745f9906d0f5fddb42e5b4e643b3a16b1b62592d1482cce396",
+  "results/extension/run-1/group-035.json": "8ebca16eba6734388519fe64f4af86b3e1fa0118c2325208788aaba3450bdada",
+  "results/extension/run-1/group-036.json": "b6d71f922d77d239714536e934b55965e70a9c5bd9047f8be1f7d29d31fe9bf8",
+  "results/extension/run-1/group-037.json": "bae693496bae8e79d9d4018d0b76184164c87493c0e960a6d7abc89a941da528",
+  "results/extension/run-1/group-038.json": "f31fe9af39ccfe7ec12b50175538bfc1a49cfa42fe3ebf0c3e495f13ab7c1cf1",
+  "results/extension/run-1/group-039.json": "0a3df128c69a5496ec74623cf47c24a630080954f2af0d7a1b7e44af37b48d08",
+  "results/extension/run-1/analysis.json": "0ce6a53a0f46602ddc523e364640117d2382ce9b9d8b3297255fa591b16f58af",
+  "results/extension/run-1/receipt-000.json.gz": "d6c55ed4d5ac681846c630fc5fbb9d303cbe9cab45ac7f32e74c8de8e484fa60",
+  "results/extension/run-1/receipt-001.json.gz": "ce98a8966b9e5bf4419ece080364bb1a86976efc8f06faf0c6d0464e69266bf6",
+  "results/extension/run-1/receipt-002.json.gz": "5104444a0f7f79397bc203932477f4d2337aa304a1953c3ff115f642f083e708",
+  "results/extension/run-1/receipt-003.json.gz": "6fcc48fb15b87f2d09763a1455500854d341b3f9c8e1b9efd6fddf4f538569c7",
+  "results/extension/run-1/receipt-004.json.gz": "8a4ccd37c444c31fe1137a5ba02462ae6970b07c16992312820ecdaabbb6d0a0",
+  "results/extension/run-1/receipt-005.json.gz": "488793f117cb7762eca68748e05a209ea9acb32c6d77cbb97bd7fc8edfc78712",
+  "results/extension/run-1/receipt-006.json.gz": "28cfbc60a119455025d79d8e52016283c3e535305786cc7a469e53ff7fc3b7e1",
+  "results/extension/run-1/receipt-007.json.gz": "e8c62aeb56dc9cf6ad5ba56431b2e34f14f430b706df409cd6b4eee13522575c",
+  "results/extension/run-1/receipt-008.json.gz": "32bdd0f6ec87592022751feeb2a71b7a33d55947aa009a3e16364cec99e10ba4",
+  "results/extension/run-1/receipt-009.json.gz": "dc0cc052abb4d2a45182f543b1ca08593f36d5abde7f61007e95c0d7d83b09ff",
+  "results/extension/run-1/receipt-010.json.gz": "16aa3ce4c156b4b6f387207619313caa446a29f1fbeb2d2cea8095df172159f0",
+  "results/extension/run-1/receipt-011.json.gz": "3e72a6f4e88848a6265b0908845e1502a92c8c9d0083c155a148630ac104ab66",
+  "results/extension/run-1/receipt-012.json.gz": "2e632a5f50dffaff86db348a5260b685f262d1e091c1a6a9660a5dd864561c38",
+  "results/extension/run-1/receipt-013.json.gz": "995f5cbed8ded8549dece55d7562497d71c3db8645470f6ec5da60a767b3c282",
+  "results/extension/run-1/receipt-014.json.gz": "98314c3b58dc3d25b549a3095b4ecdcd39842470b10f78ea1c5c91618d64a207",
+  "results/extension/run-1/receipt-015.json.gz": "9de456f5461fdf7b3d93d00ce0f03708faa9f6fa5b0ef7347435d0273cfd27dd",
+  "results/extension/run-1/receipt-016.json.gz": "e9158e24e6e21881e25c052bb5c1fa36663654111f70de6bd52c764a664791da",
+  "results/extension/run-1/receipt-017.json.gz": "403f632b4f5d941d316fcb1e2bd968f82e5f8bcfc2ca8ba9e28521a76eeef4ca",
+  "results/extension/run-1/receipt-018.json.gz": "fea7e1267b93b3f1ec4ac939b7e85121ac62b82b82d5a3731027316634a64cec",
+  "results/extension/run-1/receipt-019.json.gz": "2f37b614205022330cff251c0e9a75243f392533b7d7e640ef3cd7a8222fd931",
+  "results/extension/run-1/receipt-020.json.gz": "cdbc170be85ecce78f20b690886ba1a9a9e3bcc2495e359e1fa8568f91133fec",
+  "results/extension/run-1/receipt-021.json.gz": "ee8d5eb823eaa010dc505243774a8c6dbf6a3317e458e2b51cd3721415c8f906",
+  "results/extension/run-1/receipt-022.json.gz": "f1fa631eedeef460705536c8728c8627efe2962b2f3752c563941574570c6b98",
+  "results/extension/run-1/receipt-023.json.gz": "0b0b4b1a5c46456e44334140b149cf5bf0671d94ffa8912bc019155c3c2d4dcc",
+  "results/extension/run-1/receipt-024.json.gz": "a55f8f4e02b38483d45a640319fd6bf85f7a18570377b7f6edf5b8f8f1f0b951",
+  "results/extension/run-1/receipt-025.json.gz": "df1952f627851ece2adcb4018ab0dcb86607d76299302744dfeec999cb701c63",
+  "results/extension/run-1/receipt-026.json.gz": "f7a2beda489d8597b7924202b23f2ca2d87c179366211248ecf0735ad42dd92d",
+  "results/extension/run-1/receipt-027.json.gz": "35bc0dd067340d6ca4d8bc6a0bc21ef44ba222a3a17d9ff7022510daeb65f1c7",
+  "results/extension/run-1/receipt-028.json.gz": "31697daf0dc59bf50abde5e5c365ca0d293b2552e0d1a24c422723674e9b30ad",
+  "results/extension/run-1/receipt-029.json.gz": "3548a1cffbbdbdfcdfeb12ff930c76680f53cedd8096a4c4622d306dedd1c758",
+  "results/extension/run-1/receipt-030.json.gz": "c53dde6b2de95a0b5626fc6d29c1404b2c200c87fe56a48102b4e5d8634c083a",
+  "results/extension/run-1/receipt-031.json.gz": "b8077d6b49a1854acb04384e77c7d42b3cf6815ea94db5cadaf1a135e727bf4f",
+  "results/extension/run-1/receipt-032.json.gz": "12cafdecb758b5b91e94a0c522a1d1e7520b1f514c3baf6cb73acab3a716dfb0",
+  "results/extension/run-1/receipt-033.json.gz": "6ca1c0af3f5e138a4ea8a0440863e49692afaad5010b45248181ce04881735ef",
+  "results/extension/run-1/receipt-034.json.gz": "e48da8fc2a009956695e320d14efb0595d73831931fbfa2a5ddd889843bd188d",
+  "results/extension/run-1/receipt-035.json.gz": "f1a2082a02dd1c16cb423a9992d8f5a0164c730d7e43899b43fa5b8580c003f6",
+  "results/extension/run-1/receipt-036.json.gz": "c644f09e30f39c07888d479db3e6a80720bf03725ab7653285a7e7ee65212d9b",
+  "results/extension/run-1/receipt-037.json.gz": "57598d761b29d9440990ba224469ad547be3fa295912604b1b739a12ab70dab6",
+  "results/extension/run-1/receipt-038.json.gz": "b3e1b1f831165c6a6f56559b8de6ddb6c0e683a9a320f61f4470f1a71fb6441c",
+  "results/extension/run-1/receipt-039.json.gz": "2f9ba7b67e758c8256827900e0889c20ffe7a5485cebc42a50555bda2bf76942",
+  "results/extension/run-1/progress.jsonl": "074858442dab7c887ef7c5deb79be4250eec8f35ae64cb99c840989d9f2c7246",
+  "results/extension-run.json": "881ad59029cbfdc4359516708d81cb48754b7f5a355e851ce24f2a8fca0c9bb6",
+  "results/extension/console/run-1-runner-record.json": "cdf3c1e0b666879d93217ba35f8c17fe8a6f127a31239813b2885dc009bf58d2",
+  "results/freeze.json": "508e7ae78e6c9e65944dd1d2ffd2ba03ff0eea25d5b8feb9525af96c8f8d169e",
+  "PROTOCOL.md": "cd1a1bf7ff444bee70adb9f80b2044d62f3bcdad9e1c4d125acfcd1ec25def97",
+  "environment/pyproject.toml": "c98177322c8e3bb6916e85034251ccf3c9f923d84f01698c2856160c9255d02a",
+  "environment/uv.lock": "fd608bebadaa1ab7d79d6b75c559da584577d392ff05e368ca87d9054713ad89",
+  "scripts/_guard.py": "3697c6bff995b43e7311b016a563b24a485fd9dfdc5a8956814b7b4581e53f3b",
+  "scripts/run_baseline.py": "1d2fcaa1ffc26579b8766a96030df49fec5a395537e0110b952660f6103991bf",
+  "scripts/run_study.py": "f8cd44b899783c4243817b66492d637f0912b5315a2155d67f16bdf92d47cc24",
+  "src/fxp_contracts.py": "419edf552f9f21cbca193076033a3276d3458f0b61097ab8d1d258545dadf39e",
+  "src/fxp_sim.py": "5e465a11bdac1b2c497694e5978c6acab46f4c32a531d5c59f51f6f39851e099",
+  "src/study.py": "d076b4fe5aa0248c91f90e9ec91ce44bd6b2a8542ed253d902652ed1ba5e2fbe",
+  "tests/test_fxp.py": "390b4862a7bb3c33198493cc270a8e87c718f6fa74bd818d4547021fab778911",
+  "tests/test_runner.py": "8600a8af48a06967544d149a7f06156e31ed851003d6f886588f40209c9b9b69",
+  "private/scout/pdfs/2303.17751v1.pdf": "cfe70e95b6220067f1a25cbbaa00b19aaaa24c78f71d68723d18173c09a9d84f"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "hash: sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "11 of 11 match; changed []"
+  },
+  {
+   "name": "identity: paper PDF sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "private/scout/pdfs/2303.17751v1.pdf: cfe70e95b6220067f1a25cbbaa00b19aaaa24c78f71d68723d18173c09a9d84f"
+  },
+  {
+   "name": "identity: uv.lock pins Pacti 8892ecb",
+   "ok": true,
+   "detail": "8892ecb72ee70215571be350850f15cfe3674fa0"
+  },
+  {
+   "name": "identity: run started after the seal",
+   "ok": true,
+   "detail": "seal 2026-12-01T12:21:54+0530, run start 2026-12-01T12:26:27+0530"
+  },
+  {
+   "name": "run log: start, 40 successful group events in order, end with 0 failures",
+   "ok": true,
+   "detail": "40 group events, 40 ok"
+  },
+  {
+   "name": "run record: ran, exit 0, outputs equal the run directory listing, same verdict",
+   "ok": true,
+   "detail": "results/extension-run.json: 82 listed, 82 on disk"
+  },
+  {
+   "name": "hash: runner's original record",
+   "ok": true,
+   "detail": "sha256 cdf3c1e0b666879d93217ba35f8c17fe8a6f127a31239813b2885dc009bf58d2; 6 runner fields equal in results/extension-run.json: True"
+  },
+  {
+   "name": "hash: every receipt exited 0 and its stdout equals the group file",
+   "ok": true,
+   "detail": "40 receipts, 40 group files, mismatched []"
+  },
+  {
+   "name": "split: groups hold the 40 cohort triples regenerated from the protocol rule, in order",
+   "ok": true,
+   "detail": "40 of 40 positions match"
+  },
+  {
+   "name": "split: cohort disjoint from the development triples and the paper filter",
+   "ok": true,
+   "detail": "40 distinct triples"
+  },
+  {
+   "name": "split: each group holds the 12 settings in fixed order with matching key, family and coefficients",
+   "ok": true,
+   "detail": "0 problems []"
+  },
+  {
+   "name": "count: 480 configurations, 320 primary, 160 exact-adder",
+   "ok": true,
+   "detail": "480 configurations, 320 primary, 160 exact-adder"
+  },
+  {
+   "name": "identity: stored coefficient numerators equal 0.k truncated to cn bits",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "recompute: the recorded argmax inputs reach E",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "recompute: minimum error and number of input triples visited",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "recompute: B_T and the five per-operation maxima, exact",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "recompute: closed-form sums of the paper's and the lattice contract constants, exact",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "identity: soundness flags B_P, B_L >= E - 1e-9 and B_T >= E",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1",
+   "ok": true,
+   "detail": "480 of 480 configurations agree; first mismatches []"
+  },
+  {
+   "name": "count: summary counts equal analysis.json",
+   "ok": true,
+   "detail": "{\"primary_rows\": 320, \"primary_composed\": 320, \"primary_with_gap\": 320, \"unsound_rows\": 0, \"pacti_failure_fraction\": 0.0, \"excluded_fraction\": 0.0, \"exact_adders_rows\": 160, \"exact_adders_cross_share_zero\": 160}"
+  },
+  {
+   "name": "control: exact-adder B_T equals E exactly and S = 0",
+   "ok": true,
+   "detail": "160 of 160"
+  },
+  {
+   "name": "identity: no unsound configuration",
+   "ok": true,
+   "detail": "0 of 480"
+  },
+  {
+   "name": "recompute: largest |Pacti bound minus closed form| equals analysis.json",
+   "ok": true,
+   "detail": "B_P 2.932e-16, B_L 2.932e-16"
+  },
+  {
+   "name": "recompute: no adder residual limited by its input bounds",
+   "ok": true,
+   "detail": "0 of 480 configurations"
+  },
+  {
+   "name": "recompute: primary endpoint, median S over primary configurations with a gap",
+   "ok": true,
+   "detail": "median 0.22899864300892875 over 320 rows, 40 clusters"
+  },
+  {
+   "name": "recompute: 95 percent cluster-bootstrap intervals (10,000 resamples, seed 20261202)",
+   "ok": true,
+   "detail": "matches analysis.json within 1e-12 under: ['sorted triples, one draw per resample', 'sorted triples, one matrix draw']; all 4 cluster-order and draw variants within 0.01: True"
+  },
+  {
+   "name": "recompute: secondary medians (lattice share, within-operation share)",
+   "ok": true,
+   "detail": "lattice 0.1720753950796834, within 0.5054908480400947"
+  },
+  {
+   "name": "recompute: per-setting median S for the 8 primary settings",
+   "ok": true,
+   "detail": "{\"x=5.0|c=6.0|prod=7.0|acc=5.0\": 0.3556, \"x=5.0|c=6.0|prod=7.0|acc=6.0\": 0.2086, \"x=5.0|c=8.0|prod=7.0|acc=5.0\": 0.3143, \"x=5.0|c=8.0|prod=7.0|acc=6.0\": 0.1432, \"x=6.0|c=6.0|prod=8.0|acc=6.0\": 0.4096, \"x=6.0|c=6.0|prod=8.0|acc=7.0\": 0.2086, \"x=6.0|c=8.0|prod=8.0|acc=6.0\": 0.239, \"x=6.0|c=8.0|prod=8.0|acc=7.0\": 0.1082}"
+  },
+  {
+   "name": "recompute: sign test of triple medians against 0.5 (exact binomial)",
+   "ok": true,
+   "detail": "38 below, 2 above of 40 non-tied; p = 1.493390e-09"
+  },
+  {
+   "name": "recompute: verdict by decision rules 1 to 8",
+   "ok": true,
+   "detail": "recomputed ['supported']; reported 'H1 supported: most of the gap comes from inside single operations'"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two configurations inside group 000",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "split: each group holds the 12 settings in fixed order with matching key, family and coefficients",
+    "identity: stored coefficient numerators equal 0.k truncated to cn bits",
+    "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact",
+    "recompute: the recorded argmax inputs reach E",
+    "recompute: minimum error and number of input triples visited",
+    "recompute: B_T and the five per-operation maxima, exact",
+    "recompute: closed-form sums of the paper's and the lattice contract constants, exact",
+    "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+    "identity: soundness flags B_P, B_L >= E - 1e-9 and B_T >= E",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1",
+    "count: summary counts equal analysis.json",
+    "recompute: primary endpoint, median S over primary configurations with a gap",
+    "recompute: secondary medians (lattice share, within-operation share)",
+    "recompute: per-setting median S for the 8 primary settings"
+   ]
+  },
+  {
+   "name": "reorder: swap group files 003 and 004",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "split: groups hold the 40 cohort triples regenerated from the protocol rule, in order",
+    "split: each group holds the 12 settings in fixed order with matching key, family and coefficients",
+    "identity: stored coefficient numerators equal 0.k truncated to cn bits",
+    "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact",
+    "recompute: the recorded argmax inputs reach E",
+    "recompute: minimum error and number of input triples visited",
+    "recompute: B_T and the five per-operation maxima, exact",
+    "recompute: closed-form sums of the paper's and the lattice contract constants, exact",
+    "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+    "identity: soundness flags B_P, B_L >= E - 1e-9 and B_T >= E",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1",
+    "count: summary counts equal analysis.json",
+    "control: exact-adder B_T equals E exactly and S = 0",
+    "recompute: primary endpoint, median S over primary configurations with a gap",
+    "recompute: 95 percent cluster-bootstrap intervals (10,000 resamples, seed 20261202)",
+    "recompute: secondary medians (lattice share, within-operation share)",
+    "recompute: per-setting median S for the 8 primary settings",
+    "recompute: sign test of triple medians against 0.5 (exact binomial)"
+   ]
+  },
+  {
+   "name": "score change: one cross-operation share +0.01",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1"
+   ]
+  },
+  {
+   "name": "score change: one exhaustive maximum E +1/3200",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact"
+   ]
+  },
+  {
+   "name": "score change: one Pacti bound B_P +1e-6",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1",
+    "recompute: largest |Pacti bound minus closed form| equals analysis.json"
+   ]
+  },
+  {
+   "name": "score change: reported median S +0.001 in analysis.json",
+   "rejected": true,
+   "failed_checks": [
+    "recompute: primary endpoint, median S over primary configurations with a gap"
+   ]
+  },
+  {
+   "name": "score change: reported sign-test count below 38 to 37",
+   "rejected": true,
+   "failed_checks": [
+    "recompute: sign test of triple medians against 0.5 (exact binomial)"
+   ]
+  },
+  {
+   "name": "membership change: drop one primary configuration",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "split: each group holds the 12 settings in fixed order with matching key, family and coefficients",
+    "count: 480 configurations, 320 primary, 160 exact-adder",
+    "identity: stored coefficient numerators equal 0.k truncated to cn bits",
+    "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact",
+    "recompute: the recorded argmax inputs reach E",
+    "recompute: minimum error and number of input triples visited",
+    "recompute: B_T and the five per-operation maxima, exact",
+    "recompute: closed-form sums of the paper's and the lattice contract constants, exact",
+    "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+    "identity: soundness flags B_P, B_L >= E - 1e-9 and B_T >= E",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1",
+    "count: summary counts equal analysis.json",
+    "control: exact-adder B_T equals E exactly and S = 0",
+    "recompute: primary endpoint, median S over primary configurations with a gap",
+    "recompute: secondary medians (lattice share, within-operation share)",
+    "recompute: per-setting median S for the 8 primary settings"
+   ]
+  },
+  {
+   "name": "membership change: duplicate one configuration",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "split: each group holds the 12 settings in fixed order with matching key, family and coefficients",
+    "count: 480 configurations, 320 primary, 160 exact-adder",
+    "identity: stored coefficient numerators equal 0.k truncated to cn bits",
+    "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact",
+    "recompute: the recorded argmax inputs reach E",
+    "recompute: minimum error and number of input triples visited",
+    "recompute: B_T and the five per-operation maxima, exact",
+    "recompute: closed-form sums of the paper's and the lattice contract constants, exact",
+    "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+    "identity: soundness flags B_P, B_L >= E - 1e-9 and B_T >= E",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1"
+   ]
+  },
+  {
+   "name": "membership change: drop the last group and its receipt",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "split: groups hold the 40 cohort triples regenerated from the protocol rule, in order",
+    "count: 480 configurations, 320 primary, 160 exact-adder",
+    "count: summary counts equal analysis.json",
+    "control: exact-adder B_T equals E exactly and S = 0",
+    "recompute: primary endpoint, median S over primary configurations with a gap",
+    "recompute: secondary medians (lattice share, within-operation share)",
+    "recompute: per-setting median S for the 8 primary settings",
+    "recompute: sign test of triple medians against 0.5 (exact binomial)"
+   ]
+  },
+  {
+   "name": "membership change: relabel group 005 with a triple outside the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "split: groups hold the 40 cohort triples regenerated from the protocol rule, in order",
+    "split: each group holds the 12 settings in fixed order with matching key, family and coefficients",
+    "identity: stored coefficient numerators equal 0.k truncated to cn bits",
+    "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact",
+    "recompute: the recorded argmax inputs reach E",
+    "recompute: minimum error and number of input triples visited",
+    "recompute: B_T and the five per-operation maxima, exact",
+    "recompute: closed-form sums of the paper's and the lattice contract constants, exact",
+    "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+    "identity: soundness flags B_P, B_L >= E - 1e-9 and B_T >= E",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1",
+    "count: summary counts equal analysis.json",
+    "control: exact-adder B_T equals E exactly and S = 0",
+    "recompute: primary endpoint, median S over primary configurations with a gap",
+    "recompute: secondary medians (lattice share, within-operation share)",
+    "recompute: per-setting median S for the 8 primary settings",
+    "recompute: sign test of triple medians against 0.5 (exact binomial)"
+   ]
+  },
+  {
+   "name": "label flip: one primary configuration marked exact_adders",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "split: each group holds the 12 settings in fixed order with matching key, family and coefficients",
+    "count: 480 configurations, 320 primary, 160 exact-adder",
+    "identity: stored coefficient numerators equal 0.k truncated to cn bits",
+    "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact",
+    "recompute: the recorded argmax inputs reach E",
+    "recompute: minimum error and number of input triples visited",
+    "recompute: B_T and the five per-operation maxima, exact",
+    "recompute: closed-form sums of the paper's and the lattice contract constants, exact",
+    "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+    "identity: soundness flags B_P, B_L >= E - 1e-9 and B_T >= E",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1",
+    "count: summary counts equal analysis.json",
+    "recompute: primary endpoint, median S over primary configurations with a gap",
+    "recompute: secondary medians (lattice share, within-operation share)",
+    "recompute: per-setting median S for the 8 primary settings"
+   ]
+  },
+  {
+   "name": "label flip: one exact_adders configuration marked primary",
+   "rejected": true,
+   "failed_checks": [
+    "hash: every receipt exited 0 and its stdout equals the group file",
+    "split: each group holds the 12 settings in fixed order with matching key, family and coefficients",
+    "count: 480 configurations, 320 primary, 160 exact-adder",
+    "identity: stored coefficient numerators equal 0.k truncated to cn bits",
+    "recompute: exhaustive maximum E over all 2^(3 xn) input triples, exact",
+    "recompute: the recorded argmax inputs reach E",
+    "recompute: minimum error and number of input triples visited",
+    "recompute: B_T and the five per-operation maxima, exact",
+    "recompute: closed-form sums of the paper's and the lattice contract constants, exact",
+    "identity: Pacti's B_P and B_L equal the closed forms within 1e-9",
+    "identity: soundness flags B_P, B_L >= E - 1e-9 and B_T >= E",
+    "recompute: gap, three slacks and three shares within 1e-12; shares sum to 1",
+    "count: summary counts equal analysis.json",
+    "control: exact-adder B_T equals E exactly and S = 0"
+   ]
+  },
+  {
+   "name": "label flip: verdict string changed to H1 rejected",
+   "rejected": true,
+   "failed_checks": [
+    "run record: ran, exit 0, outputs equal the run directory listing, same verdict",
+    "recompute: verdict by decision rules 1 to 8"
+   ]
+  },
+  {
+   "name": "hash: a sealed file's content no longer matches its seal",
+   "rejected": true,
+   "failed_checks": [
+    "hash: sealed files match results/freeze.json"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.22899864300892875,
+  "primary_endpoint_ci95": {
+   "cohort order, one draw per resample": {
+    "S": [
+     0.16842105263158239,
+     0.29461525855687615
+    ],
+    "lat": [
+     0.13227513227513385,
+     0.2503576537911314
+    ],
+    "wit": [
+     0.43178893178921285,
+     0.5751041305102516
+    ]
+   },
+   "cohort order, one matrix draw": {
+    "S": [
+     0.16842105263158239,
+     0.29461525855687615
+    ],
+    "lat": [
+     0.13227513227513385,
+     0.2503576537911314
+    ],
+    "wit": [
+     0.43178893178921285,
+     0.5751041305102516
+    ]
+   },
+   "sorted triples, one draw per resample": {
+    "S": [
+     0.16864324399388853,
+     0.2873646597351068
+    ],
+    "lat": [
+     0.13227513227513304,
+     0.2536686730353395
+    ],
+    "wit": [
+     0.4350064350063863,
+     0.5746268656716765
+    ]
+   },
+   "sorted triples, one matrix draw": {
+    "S": [
+     0.16864324399388853,
+     0.2873646597351068
+    ],
+    "lat": [
+     0.13227513227513304,
+     0.2536686730353395
+    ],
+    "wit": [
+     0.4350064350063863,
+     0.5746268656716765
+    ]
+   }
+  },
+  "ci_variants_matching_within_1e-12": [
+   "sorted triples, one draw per resample",
+   "sorted triples, one matrix draw"
+  ],
+  "sign_test": {
+   "below": 38,
+   "above": 2,
+   "non_tied": 40,
+   "p_value": 1.4933903003111482e-09
+  },
+  "verdict": [
+   "supported"
+  ],
+  "counts": {
+   "primary_rows": 320,
+   "primary_composed": 320,
+   "primary_with_gap": 320,
+   "unsound_rows": 0,
+   "pacti_failure_fraction": 0.0,
+   "excluded_fraction": 0.0,
+   "exact_adders_rows": 160,
+   "exact_adders_cross_share_zero": 160
+  },
+  "per_setting_median_S": {
+   "x=5.0|c=6.0|prod=7.0|acc=5.0": 0.35562926760414665,
+   "x=5.0|c=6.0|prod=7.0|acc=6.0": 0.20862476727217494,
+   "x=5.0|c=8.0|prod=7.0|acc=5.0": 0.3143352824005965,
+   "x=5.0|c=8.0|prod=7.0|acc=6.0": 0.14318854491639965,
+   "x=6.0|c=6.0|prod=8.0|acc=6.0": 0.409618455232244,
+   "x=6.0|c=6.0|prod=8.0|acc=7.0": 0.2086247672721837,
+   "x=6.0|c=8.0|prod=8.0|acc=6.0": 0.2390291532989044,
+   "x=6.0|c=8.0|prod=8.0|acc=7.0": 0.10815785290599801
+  },
+  "ci95_width": 0.11872141574121825,
+  "max_abs_bound_minus_closed_form": {
+   "b_pacti": 2.931682674400804e-16,
+   "b_lattice": 2.931682674400804e-16
+  },
+  "configurations_recomputed_from_first_principles": 480
+ },
+ "reported_number_review": {
+  "source": "stage 9 result block of CONTINUATION.md, numbers rounded to 3 decimals there",
+  "gating": false,
+  "claims": [
+   {
+    "claim": "median S 0.229",
+    "holds": true
+   },
+   {
+    "claim": "interval 0.169 to 0.287",
+    "holds": true
+   },
+   {
+    "claim": "interval width 0.118",
+    "holds": false
+   },
+   {
+    "claim": "38 of 40 triple medians below 0.5, 2 above",
+    "holds": true
+   },
+   {
+    "claim": "triples above 0.5: (27, 36, 11) 0.511, (10, 43, 43) 0.594",
+    "holds": true
+   },
+   {
+    "claim": "p = 1.5e-9",
+    "holds": true
+   },
+   {
+    "claim": "unsound rows 0 of 480",
+    "holds": true
+   },
+   {
+    "claim": "control 160 of 160",
+    "holds": true
+   },
+   {
+    "claim": "Pacti failures 0 of 320",
+    "holds": true
+   },
+   {
+    "claim": "largest bound minus closed form 2.9e-16",
+    "holds": true
+   },
+   {
+    "claim": "lattice share 0.172 (0.132 to 0.254)",
+    "holds": true
+   },
+   {
+    "claim": "within-operation share 0.505 (0.435 to 0.575)",
+    "holds": true
+   },
+   {
+    "claim": "per-setting median S from 0.108 (6, 8, 7) to 0.410 (6, 6, 6)",
+    "holds": true
+   },
+   {
+    "claim": "dropping 2 adder bits gives a higher median S than dropping 1 in 4 of 4 pairs",
+    "holds": true
+   },
+   {
+    "claim": "single-configuration S from 0 to 0.939",
+    "holds": true
+   }
+  ],
+  "not_holding": [
+   "interval width 0.118"
+  ]
+ },
+ "not_recomputed": [
+  "B_P and B_L by a Pacti composition: checked instead against closed-form sums of the contract constants as PROTOCOL.md describes them (multiplier: coefficient error at the largest input plus 2^-pf minus 2^-(xf+cf), or the gcd lattice term for B_L; adder: 2^-af minus 2^-pf), within 1e-9",
+  "the paper PDF itself was not read for this validator; its hash is checked against PROTOCOL.md",
+  "run times and timestamps"
+ ],
+ "seconds": 26.9
+}

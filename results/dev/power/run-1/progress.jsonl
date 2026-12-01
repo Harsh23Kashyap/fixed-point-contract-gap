@@ -1,0 +1,9 @@
+{"time": "2026-12-01T12:09:12+0530", "event": "start", "slice": "dev", "groups": 7}
+{"time": "2026-12-01T12:09:13+0530", "event": "group", "index": 0, "ok": true, "seconds": 1.255}
+{"time": "2026-12-01T12:09:20+0530", "event": "group", "index": 1, "ok": true, "seconds": 6.933}
+{"time": "2026-12-01T12:09:26+0530", "event": "group", "index": 2, "ok": true, "seconds": 6.22}
+{"time": "2026-12-01T12:09:32+0530", "event": "group", "index": 3, "ok": true, "seconds": 5.345}
+{"time": "2026-12-01T12:09:37+0530", "event": "group", "index": 4, "ok": true, "seconds": 5.515}
+{"time": "2026-12-01T12:09:43+0530", "event": "group", "index": 5, "ok": true, "seconds": 5.437}
+{"time": "2026-12-01T12:09:48+0530", "event": "group", "index": 6, "ok": true, "seconds": 5.393}
+{"time": "2026-12-01T12:09:59+0530", "event": "end", "failures": 0}

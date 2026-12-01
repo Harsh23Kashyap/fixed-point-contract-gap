@@ -1,0 +1,5 @@
+Using CPython 3.11.15 interpreter at: /opt/homebrew/opt/python@3.11/bin/python3.11
+   Updating https://github.com/pacti-org/pacti (8892ecb72ee70215571be350850f15cfe3674fa0)
+    Updated https://github.com/pacti-org/pacti (8892ecb72ee70215571be350850f15cfe3674fa0)
+Resolved 21 packages in 14.37s
+uv lock --python /opt/homebrew/bin/python3.11  0.49s user 0.55s system 7% cpu 14.430 total
