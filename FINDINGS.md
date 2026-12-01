@@ -83,7 +83,7 @@ Exact commands are recorded in results/extension-run.json and results/rerun.json
 - The case study pins only Pacti. Python 3.11.15, numpy 1.25.2, scipy 1.11.2 and sympy 1.12 are our choice from around the commit date, so scipy's LP solver could differ from the one the authors ran. In these runs Pacti's bounds equal the closed forms within 2.9e-16.
 - Rule 2 of the decision rule (exact equality in the negative control) was added at 12:15, after the first development run at 12:09. It has no free parameter.
 - The freeze is a local sha256 seal, not a public pre-registration.
-- This package studies the Pacti paper, not the MEMOCODE '25 paper (Yu and Sangiovanni-Vincentelli) named in the workbook. That paper failed access by script (ACM bot check) and has no released code.
+- This package studies the Pacti paper, not the MEMOCODE '25 paper (Yu and Sangiovanni-Vincentelli) named in the initial candidate list. That paper failed access by script (ACM bot check) and has no released code.
 - Timing is descriptive and was not compared between runs. The rerun took 14 to 31 s per group against about 5.5 s in the first run, because it imported without a bytecode cache.
 
 ## Unrun

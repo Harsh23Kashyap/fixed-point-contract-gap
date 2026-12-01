@@ -1,12 +1,12 @@
 # Paper selection
 
-Checked 2026-12-01. Candidate pool: 19 arXiv records listing Alberto Sangiovanni-Vincentelli as an author since 2023 (export.arxiv.org query `au:"Sangiovanni-Vincentelli"`), plus 39 OpenAlex works for author A5088660554 dated 2023 or later. No paper was named or offered by the professor; his only reply on record does not mention one. The paper from Harsh's workbook is therefore considered first, then the others.
+Checked 2026-12-01. Candidate pool: 19 arXiv records listing Alberto Sangiovanni-Vincentelli as an author since 2023 (export.arxiv.org query `au:"Sangiovanni-Vincentelli"`), plus 39 OpenAlex works for author A5088660554 dated 2023 or later. No paper was named or offered by the professor; his only reply on record does not mention one. The paper from the initial candidate list is therefore considered first, then the others.
 
 Machine: Apple laptop, CPU only, free tools, no Docker. Gate items: authorship (he is listed, with a Berkeley affiliation), access (full text fetchable by script), artifact (code exists and its LICENSE file was read), data (public), compute fit (primary experiment in under an hour on CPU), scale (the effect still shows at that size).
 
 Substance scores are my judgment from the full text where it was readable, and from the abstract otherwise: scientific value /30, centrality to his work /25, headroom for a local extension /20, scale invariance /15, application and fit /10.
 
-## 1. Ensuring Strong Replaceability of Assume-guarantee Contract for Feedback Composition (workbook candidate)
+## 1. Ensuring Strong Replaceability of Assume-guarantee Contract for Feedback Composition (initial candidate list candidate)
 
 - Venue and year: MEMOCODE '25 proceedings, pages 47 to 56, 2025. DOI 10.1145/3742875.3754688.
 - Authors: Sheng-Jung Yu, Alberto Sangiovanni-Vincentelli (last of 2). Both UC Berkeley per Crossref.
@@ -106,4 +106,4 @@ The component to reproduce is case study 5.4, fixed-point error bounds for signa
 
 A first check of the released notebook output shows add_out2_e ≤ 0.0769 and an enumerated 0.06875, one tenth of the paper's figures. That discrepancy is recorded for the reading stage and is not yet explained.
 
-Workbook candidate 1 scores high on centrality (two authors, he is senior) but fails access by script and has no code, so this budget cannot reproduce it from evidence. It can still be cited in outreach as his recent two-author work with Sheng-Jung Yu.
+initial candidate list candidate 1 scores high on centrality (two authors, he is senior) but fails access by script and has no code, so this budget cannot reproduce it from evidence. It can still be cited in outreach as his recent two-author work with Sheng-Jung Yu.
